@@ -1,0 +1,791 @@
+week,rank,card,copies,pct_of_total
+2021-11-22,1,Cleansing Wildfire,4,5.97
+2021-11-22,2,Counterspell,4,5.97
+2021-11-22,3,Dust to Dust,4,5.97
+2021-11-22,4,Galvanic Blast,4,5.97
+2021-11-22,5,Mulldrifter,4,5.97
+2021-11-22,6,Preordain,4,5.97
+2021-11-22,7,Rustvale Bridge,4,5.97
+2021-11-22,8,Silverbluff Bridge,4,5.97
+2021-11-22,9,Archaeomancer,3,4.48
+2021-11-22,10,Dawnbringer Cleric,3,4.48
+2021-11-29,1,Galvanic Blast,8,5.67
+2021-11-29,2,Pyroblast,6,4.26
+2021-11-29,3,Atog,4,2.84
+2021-11-29,4,Chromatic Star,4,2.84
+2021-11-29,5,Cleansing Wildfire,4,2.84
+2021-11-29,6,Counterspell,4,2.84
+2021-11-29,7,Darksteel Citadel,4,2.84
+2021-11-29,8,Deadly Dispute,4,2.84
+2021-11-29,9,Disciple of the Vault,4,2.84
+2021-11-29,10,Drossforge Bridge,4,2.84
+2021-12-20,1,Abundant Growth,4,2.99
+2021-12-20,2,Ancestral Mask,4,2.99
+2021-12-20,3,Armadillo Cloak,4,2.99
+2021-12-20,4,Atog,4,2.99
+2021-12-20,5,Chromatic Star,4,2.99
+2021-12-20,6,Darksteel Citadel,4,2.99
+2021-12-20,7,Deadly Dispute,4,2.99
+2021-12-20,8,Disciple of the Vault,4,2.99
+2021-12-20,9,Drossforge Bridge,4,2.99
+2021-12-20,10,Ethereal Armor,4,2.99
+2022-01-03,1,Abundant Growth,4,3.36
+2022-01-03,2,Ancestral Mask,4,3.36
+2022-01-03,3,Armadillo Cloak,4,3.36
+2022-01-03,4,Blue Elemental Blast,4,3.36
+2022-01-03,5,Bonder's Ornament,4,3.36
+2022-01-03,6,Ethereal Armor,4,3.36
+2022-01-03,7,Gladecover Scout,4,3.36
+2022-01-03,8,Gut Shot,4,3.36
+2022-01-03,9,Impulse,4,3.36
+2022-01-03,10,Mulldrifter,4,3.36
+2022-01-17,1,Red Elemental Blast,8,3.96
+2022-01-17,2,Blue Elemental Blast,6,2.97
+2022-01-17,3,Ash Barrens,4,1.98
+2022-01-17,4,Barren Moor,4,1.98
+2022-01-17,5,Bonder's Ornament,4,1.98
+2022-01-17,6,Cabal Ritual,4,1.98
+2022-01-17,7,Chromatic Star,4,1.98
+2022-01-17,8,Dark Ritual,4,1.98
+2022-01-17,9,Deadly Dispute,4,1.98
+2022-01-17,10,Disciple of the Vault,4,1.98
+2022-04-04,1,Brainstorm,4,6.90
+2022-04-04,2,Counterspell,4,6.90
+2022-04-04,3,Faerie Seer,4,6.90
+2022-04-04,4,Lightning Bolt,4,6.90
+2022-04-04,5,Skred,4,6.90
+2022-04-04,6,Spellstutter Sprite,4,6.90
+2022-04-04,7,Ash Barrens,3,5.17
+2022-04-04,8,Augur of Bolas,3,5.17
+2022-04-04,9,Hydroblast,3,5.17
+2022-04-04,10,Ninja of the Deep Hours,3,5.17
+2022-05-16,1,Blue Elemental Blast,4,6.90
+2022-05-16,2,Counterspell,4,6.90
+2022-05-16,3,Faerie Miscreant,4,6.90
+2022-05-16,4,Faerie Seer,4,6.90
+2022-05-16,5,Moon-Circuit Hacker,4,6.90
+2022-05-16,6,Preordain,4,6.90
+2022-05-16,7,Snap,4,6.90
+2022-05-16,8,Spellstutter Sprite,4,6.90
+2022-05-16,9,Annul,3,5.17
+2022-05-16,10,Delver of Secrets,3,5.17
+2022-07-04,1,Chromatic Star,4,6.06
+2022-07-04,2,Deadly Dispute,4,6.06
+2022-07-04,3,Drossforge Bridge,4,6.06
+2022-07-04,4,First Day of Class,4,6.06
+2022-07-04,5,Goblin Matron,4,6.06
+2022-07-04,6,Ichor Wellspring,4,6.06
+2022-07-04,7,Lightning Bolt,4,6.06
+2022-07-04,8,Putrid Goblin,4,6.06
+2022-07-04,9,Skirk Prospector,4,6.06
+2022-07-04,10,Unearth,4,6.06
+2022-09-12,1,Chain Lightning,4,6.45
+2022-09-12,2,Chromatic Star,4,6.45
+2022-09-12,3,Experimental Synthesizer,4,6.45
+2022-09-12,4,Galvanic Blast,4,6.45
+2022-09-12,5,Great Furnace,4,6.45
+2022-09-12,6,Kuldotha Rebirth,4,6.45
+2022-09-12,7,Lightning Bolt,4,6.45
+2022-09-12,8,Monastery Swiftspear,4,6.45
+2022-09-12,9,Reckless Impulse,4,6.45
+2022-09-12,10,Voldaren Epicure,4,6.45
+2022-09-26,1,Pyroblast,5,2.66
+2022-09-26,2,Basilisk Gate,4,2.13
+2022-09-26,3,Battle Screech,4,2.13
+2022-09-26,4,Brainstorm,4,2.13
+2022-09-26,5,Chain Lightning,4,2.13
+2022-09-26,6,Chromatic Star,4,2.13
+2022-09-26,7,Citadel Gate,4,2.13
+2022-09-26,8,Cliffgate,4,2.13
+2022-09-26,9,Consider,4,2.13
+2022-09-26,10,Counterspell,4,2.13
+2023-12-04,1,Axebane Guardian,4,6.45
+2023-12-04,2,Drift of Phantasms,4,6.45
+2023-12-04,3,Lead the Stampede,4,6.45
+2023-12-04,4,Overgrown Battlement,4,6.45
+2023-12-04,5,Quirion Ranger,4,6.45
+2023-12-04,6,Saruli Caretaker,4,6.45
+2023-12-04,7,Shield-Wall Sentinel,4,6.45
+2023-12-04,8,Winding Way,4,6.45
+2023-12-04,9,Negate,3,4.84
+2023-12-04,10,Return to Nature,3,4.84
+2024-01-01,1,Basilisk Gate,4,5.71
+2024-01-01,2,Brainstorm,4,5.71
+2024-01-01,3,Citadel Gate,4,5.71
+2024-01-01,4,Counterspell,4,5.71
+2024-01-01,5,Dust to Dust,4,5.71
+2024-01-01,6,Hydroblast,4,5.71
+2024-01-01,7,Preordain,4,5.71
+2024-01-01,8,Prismatic Strands,4,5.71
+2024-01-01,9,Red Elemental Blast,4,5.71
+2024-01-01,10,Sacred Cat,4,5.71
+2024-01-15,1,Brainstorm,8,6.25
+2024-01-15,2,Counterspell,8,6.25
+2024-01-15,3,Hydroblast,6,4.69
+2024-01-15,4,Lórien Revealed,6,4.69
+2024-01-15,5,Augur of Bolas,4,3.12
+2024-01-15,6,Basilisk Gate,4,3.12
+2024-01-15,7,Citadel Gate,4,3.12
+2024-01-15,8,Dispel,4,3.12
+2024-01-15,9,Dust to Dust,4,3.12
+2024-01-15,10,Ponder,4,3.12
+2024-01-22,1,Brainstorm,8,4.17
+2024-01-22,2,Counterspell,8,4.17
+2024-01-22,3,Cast Down,6,3.12
+2024-01-22,4,Hydroblast,6,3.12
+2024-01-22,5,Lórien Revealed,6,3.12
+2024-01-22,6,Snuff Out,6,3.12
+2024-01-22,7,Thorn of the Black Rose,5,2.60
+2024-01-22,8,Augur of Bolas,4,2.08
+2024-01-22,9,Basilisk Gate,4,2.08
+2024-01-22,10,Citadel Gate,4,2.08
+2024-03-04,1,Augur of Bolas,4,6.67
+2024-03-04,2,Brainstorm,4,6.67
+2024-03-04,3,Counterspell,4,6.67
+2024-03-04,4,Hydroblast,4,6.67
+2024-03-04,5,Lórien Revealed,4,6.67
+2024-03-04,6,Snuff Out,4,6.67
+2024-03-04,7,Spellstutter Sprite,4,6.67
+2024-03-04,8,Faerie Seer,3,5.00
+2024-03-04,9,Blue Elemental Blast,2,3.33
+2024-03-04,10,Cast Down,2,3.33
+2024-03-18,1,Brainstorm,8,6.15
+2024-03-18,2,Counterspell,8,6.15
+2024-03-18,3,Hydroblast,8,6.15
+2024-03-18,4,Lórien Revealed,7,5.38
+2024-03-18,5,Preordain,5,3.85
+2024-03-18,6,Augur of Bolas,4,3.08
+2024-03-18,7,Basilisk Gate,4,3.08
+2024-03-18,8,Citadel Gate,4,3.08
+2024-03-18,9,Dust to Dust,4,3.08
+2024-03-18,10,Prismatic Strands,4,3.08
+2024-04-08,1,Basilisk Gate,4,2.96
+2024-04-08,2,Brainstorm,4,2.96
+2024-04-08,3,Citadel Gate,4,2.96
+2024-04-08,4,Counterspell,4,2.96
+2024-04-08,5,Deadly Dispute,4,2.96
+2024-04-08,6,Dust to Dust,4,2.96
+2024-04-08,7,Hydroblast,4,2.96
+2024-04-08,8,Khalni Garden,4,2.96
+2024-04-08,9,Preordain,4,2.96
+2024-04-08,10,Prismatic Strands,4,2.96
+2024-06-17,1,Deadly Dispute,4,5.97
+2024-06-17,2,Drossforge Bridge,4,5.97
+2024-06-17,3,First Day of Class,4,5.97
+2024-06-17,4,Goblin Matron,4,5.97
+2024-06-17,5,Ichor Wellspring,4,5.97
+2024-06-17,6,Putrid Goblin,4,5.97
+2024-06-17,7,Red Elemental Blast,4,5.97
+2024-06-17,8,Skirk Prospector,4,5.97
+2024-06-17,9,Unearth,4,5.97
+2024-06-17,10,Cast into the Fire,3,4.48
+2024-06-24,1,Deadly Dispute,8,5.97
+2024-06-24,2,Red Elemental Blast,8,5.97
+2024-06-24,3,Duress,7,5.22
+2024-06-24,4,Ichor Wellspring,7,5.22
+2024-06-24,5,Chromatic Star,6,4.48
+2024-06-24,6,Drossforge Bridge,6,4.48
+2024-06-24,7,Basking Broodscale,4,2.99
+2024-06-24,8,Eviscerator's Insight,4,2.99
+2024-06-24,9,First Day of Class,4,2.99
+2024-06-24,10,Goblin Matron,4,2.99
+2024-07-08,1,Deadly Dispute,12,4.51
+2024-07-08,2,Ichor Wellspring,11,4.14
+2024-07-08,3,Drossforge Bridge,9,3.38
+2024-07-08,4,Red Elemental Blast,8,3.01
+2024-07-08,5,Duress,7,2.63
+2024-07-08,6,Gorilla Shaman,7,2.63
+2024-07-08,7,Vault of Whispers,7,2.63
+2024-07-08,8,Cast Down,6,2.26
+2024-07-08,9,Chromatic Star,6,2.26
+2024-07-08,10,Cast into the Fire,5,1.88
+2024-07-29,1,Gorilla Shaman,6,3.16
+2024-07-29,2,Annoyed Altisaur,4,2.11
+2024-07-29,3,Arbor Elf,4,2.11
+2024-07-29,4,Avenging Hunter,4,2.11
+2024-07-29,5,Battle Screech,4,2.11
+2024-07-29,6,Blue Elemental Blast,4,2.11
+2024-07-29,7,Boarding Party,4,2.11
+2024-07-29,8,Breath Weapon,4,2.11
+2024-07-29,9,Cast into the Fire,4,2.11
+2024-07-29,10,Deadly Dispute,4,2.11
+2024-08-12,1,Cast into the Fire,6,5.00
+2024-08-12,2,Gorilla Shaman,5,4.17
+2024-08-12,3,Annoyed Altisaur,4,3.33
+2024-08-12,4,Arbor Elf,4,3.33
+2024-08-12,5,Avenging Hunter,4,3.33
+2024-08-12,6,Boarding Party,4,3.33
+2024-08-12,7,Deglamer,4,3.33
+2024-08-12,8,Eldrazi Repurposer,4,3.33
+2024-08-12,9,Experimental Synthesizer,4,3.33
+2024-08-12,10,Galvanic Blast,4,3.33
+2024-08-19,1,Galvanic Blast,8,4.12
+2024-08-19,2,Cast into the Fire,6,3.09
+2024-08-19,3,Great Furnace,6,3.09
+2024-08-19,4,Gorilla Shaman,5,2.58
+2024-08-19,5,Annoyed Altisaur,4,2.06
+2024-08-19,6,Arbor Elf,4,2.06
+2024-08-19,7,Avenging Hunter,4,2.06
+2024-08-19,8,Blue Elemental Blast,4,2.06
+2024-08-19,9,Boarding Party,4,2.06
+2024-08-19,10,Deadly Dispute,4,2.06
+2024-08-26,1,Galvanic Blast,8,4.10
+2024-08-26,2,Blue Elemental Blast,7,3.59
+2024-08-26,3,Great Furnace,6,3.08
+2024-08-26,4,Annul,4,2.05
+2024-08-26,5,Brainstorm,4,2.05
+2024-08-26,6,Cast into the Fire,4,2.05
+2024-08-26,7,Counterspell,4,2.05
+2024-08-26,8,Cryptic Serpent,4,2.05
+2024-08-26,9,Deadly Dispute,4,2.05
+2024-08-26,10,Deem Inferior,4,2.05
+2024-11-18,1,Basking Broodscale,4,6.06
+2024-11-18,2,Deadly Dispute,4,6.06
+2024-11-18,3,Eviscerator's Insight,4,6.06
+2024-11-18,4,Ichor Wellspring,4,6.06
+2024-11-18,5,Khalni Garden,4,6.06
+2024-11-18,6,Malevolent Rumble,4,6.06
+2024-11-18,7,Sadistic Glee,4,6.06
+2024-11-18,8,Shambling Ghast,4,6.06
+2024-11-18,9,Snuff Out,4,6.06
+2024-11-18,10,Tamiyo's Safekeeping,4,6.06
+2024-12-16,1,Deadly Dispute,4,5.33
+2024-12-16,2,Drossforge Bridge,4,5.33
+2024-12-16,3,Galvanic Blast,4,5.33
+2024-12-16,4,Hydroblast,4,5.33
+2024-12-16,5,Ichor Wellspring,4,5.33
+2024-12-16,6,Mistvault Bridge,4,5.33
+2024-12-16,7,Myr Enforcer,4,5.33
+2024-12-16,8,Pyroblast,4,5.33
+2024-12-16,9,Reckoner's Bargain,4,5.33
+2024-12-16,10,Refurbished Familiar,4,5.33
+2025-01-20,1,Bring the Ending,4,5.63
+2025-01-20,2,Contentious Plan,4,5.63
+2025-01-20,3,Experimental Augury,4,5.63
+2025-01-20,4,Hickory Woodlot,4,5.63
+2025-01-20,5,Infectious Inquiry,4,5.63
+2025-01-20,6,Lotus Petal,4,5.63
+2025-01-20,7,Lórien Revealed,4,5.63
+2025-01-20,8,Peat Bog,4,5.63
+2025-01-20,9,Pentad Prism,4,5.63
+2025-01-20,10,Saprazzan Skerry,4,5.63
+2025-02-03,1,Lórien Revealed,8,6.06
+2025-02-03,2,Dispel,5,3.79
+2025-02-03,3,Blue Elemental Blast,4,3.03
+2025-02-03,4,Brainstorm,4,3.03
+2025-02-03,5,Bring the Ending,4,3.03
+2025-02-03,6,Contentious Plan,4,3.03
+2025-02-03,7,Counterspell,4,3.03
+2025-02-03,8,Experimental Augury,4,3.03
+2025-02-03,9,Hickory Woodlot,4,3.03
+2025-02-03,10,Infectious Inquiry,4,3.03
+2025-02-24,1,Blue Elemental Blast,7,5.19
+2025-02-24,2,Cast Down,5,3.70
+2025-02-24,3,Brainstorm,4,2.96
+2025-02-24,4,Counterspell,4,2.96
+2025-02-24,5,Deadly Dispute,4,2.96
+2025-02-24,6,Drossforge Bridge,4,2.96
+2025-02-24,7,Galvanic Blast,4,2.96
+2025-02-24,8,Ichor Wellspring,4,2.96
+2025-02-24,9,Krark-Clan Shaman,4,2.96
+2025-02-24,10,Lórien Revealed,4,2.96
+2025-03-17,1,Deadly Dispute,8,5.37
+2025-03-17,2,Drossforge Bridge,8,5.37
+2025-03-17,3,Galvanic Blast,8,5.37
+2025-03-17,4,Ichor Wellspring,8,5.37
+2025-03-17,5,Krark-Clan Shaman,8,5.37
+2025-03-17,6,Mistvault Bridge,8,5.37
+2025-03-17,7,Myr Enforcer,8,5.37
+2025-03-17,8,Reckoner's Bargain,8,5.37
+2025-03-17,9,Refurbished Familiar,8,5.37
+2025-03-17,10,Blue Elemental Blast,7,4.70
+2025-05-12,1,Drossforge Bridge,4,5.41
+2025-05-12,2,Galvanic Blast,4,5.41
+2025-05-12,3,Ichor Wellspring,4,5.41
+2025-05-12,4,Krark-Clan Shaman,4,5.41
+2025-05-12,5,Mistvault Bridge,4,5.41
+2025-05-12,6,Myr Enforcer,4,5.41
+2025-05-12,7,Nihil Spellbomb,4,5.41
+2025-05-12,8,Reckoner's Bargain,4,5.41
+2025-05-12,9,Refurbished Familiar,4,5.41
+2025-05-12,10,Thoughtcast,4,5.41
+2025-05-26,1,Drossforge Bridge,4,2.94
+2025-05-26,2,Fyndhorn Elves,4,2.94
+2025-05-26,3,Galvanic Blast,4,2.94
+2025-05-26,4,Generous Ent,4,2.94
+2025-05-26,5,Ichor Wellspring,4,2.94
+2025-05-26,6,Krark-Clan Shaman,4,2.94
+2025-05-26,7,Lead the Stampede,4,2.94
+2025-05-26,8,Masked Vandal,4,2.94
+2025-05-26,9,Mistvault Bridge,4,2.94
+2025-05-26,10,Myr Enforcer,4,2.94
+2025-07-07,1,Cleansing Wildfire,4,5.71
+2025-07-07,2,Drossforge Bridge,4,5.71
+2025-07-07,3,Fanatical Offering,4,5.71
+2025-07-07,4,Ichor Wellspring,4,5.71
+2025-07-07,5,Refurbished Familiar,4,5.71
+2025-07-07,6,Slagwoods Bridge,4,5.71
+2025-07-07,7,Twisted Landscape,4,5.71
+2025-07-07,8,Weather the Storm,4,5.71
+2025-07-07,9,Writhing Chrysalis,4,5.71
+2025-07-07,10,Cast Down,3,4.29
+2025-07-21,1,Brainstorm,4,3.08
+2025-07-21,2,Cleansing Wildfire,4,3.08
+2025-07-21,3,Drossforge Bridge,4,3.08
+2025-07-21,4,Fanatical Offering,4,3.08
+2025-07-21,5,High Tide,4,3.08
+2025-07-21,6,Hydroblast,4,3.08
+2025-07-21,7,Ichor Wellspring,4,3.08
+2025-07-21,8,Ideas Unbound,4,3.08
+2025-07-21,9,Lórien Revealed,4,3.08
+2025-07-21,10,Merchant Scroll,4,3.08
+2025-07-28,1,Fanatical Offering,8,4.12
+2025-07-28,2,Weather the Storm,8,4.12
+2025-07-28,3,Cast Down,7,3.61
+2025-07-28,4,Duress,7,3.61
+2025-07-28,5,Ichor Wellspring,7,3.61
+2025-07-28,6,Lembas,5,2.58
+2025-07-28,7,Troublemaker Ouphe,5,2.58
+2025-07-28,8,Brainstorm,4,2.06
+2025-07-28,9,Cleansing Wildfire,4,2.06
+2025-07-28,10,Defile,4,2.06
+2025-08-04,1,Brainstorm,8,4.37
+2025-08-04,2,Hydroblast,8,4.37
+2025-08-04,3,Lórien Revealed,8,4.37
+2025-08-04,4,Dispel,5,2.73
+2025-08-04,5,Annul,4,2.19
+2025-08-04,6,Cast Down,4,2.19
+2025-08-04,7,Counterspell,4,2.19
+2025-08-04,8,Cryptic Serpent,4,2.19
+2025-08-04,9,Defile,4,2.19
+2025-08-04,10,Delver of Secrets,4,2.19
+2025-08-18,1,Lórien Revealed,8,4.35
+2025-08-18,2,Brainstorm,7,3.80
+2025-08-18,3,Blue Elemental Blast,5,2.72
+2025-08-18,4,Annul,4,2.17
+2025-08-18,5,Cast Down,4,2.17
+2025-08-18,6,Counterspell,4,2.17
+2025-08-18,7,Cryptic Serpent,4,2.17
+2025-08-18,8,Defile,4,2.17
+2025-08-18,9,Delver of Secrets,4,2.17
+2025-08-18,10,Dispel,4,2.17
+2025-09-01,1,Drossforge Bridge,4,2.96
+2025-09-01,2,Galvanic Blast,4,2.96
+2025-09-01,3,Hidden Strings,4,2.96
+2025-09-01,4,High Tide,4,2.96
+2025-09-01,5,Hydroblast,4,2.96
+2025-09-01,6,Ichor Wellspring,4,2.96
+2025-09-01,7,Ideas Unbound,4,2.96
+2025-09-01,8,Lórien Revealed,4,2.96
+2025-09-01,9,Merchant Scroll,4,2.96
+2025-09-01,10,Mistvault Bridge,4,2.96
+2025-09-29,1,Brainstorm,4,6.78
+2025-09-29,2,Counterspell,4,6.78
+2025-09-29,3,Cryptic Serpent,4,6.78
+2025-09-29,4,Delver of Secrets,4,6.78
+2025-09-29,5,Hydroblast,4,6.78
+2025-09-29,6,Lórien Revealed,4,6.78
+2025-09-29,7,Mental Note,4,6.78
+2025-09-29,8,Thought Scour,4,6.78
+2025-09-29,9,Tolarian Terror,4,6.78
+2025-09-29,10,Annul,3,5.08
+2025-10-20,1,Hydroblast,8,6.50
+2025-10-20,2,Lórien Revealed,6,4.88
+2025-10-20,3,Azorius Chancery,4,3.25
+2025-10-20,4,Brainstorm,4,3.25
+2025-10-20,5,Counterspell,4,3.25
+2025-10-20,6,Cryptic Serpent,4,3.25
+2025-10-20,7,Deep Analysis,4,3.25
+2025-10-20,8,Delver of Secrets,4,3.25
+2025-10-20,9,Dust to Dust,4,3.25
+2025-10-20,10,God-Pharaoh's Faithful,4,3.25
+2025-11-03,1,Azorius Chancery,4,3.01
+2025-11-03,2,Cast Down,4,3.01
+2025-11-03,3,Cleansing Wildfire,4,3.01
+2025-11-03,4,Drossforge Bridge,4,3.01
+2025-11-03,5,Dust to Dust,4,3.01
+2025-11-03,6,Fanatical Offering,4,3.01
+2025-11-03,7,God-Pharaoh's Faithful,4,3.01
+2025-11-03,8,Hydroblast,4,3.01
+2025-11-03,9,Ichor Wellspring,4,3.01
+2025-11-03,10,Mulldrifter,4,3.01
+2025-11-10,1,Dust to Dust,8,4.19
+2025-11-10,2,Thraben Charm,5,2.62
+2025-11-10,3,Azorius Chancery,4,2.09
+2025-11-10,4,Battle Screech,4,2.09
+2025-11-10,5,Cast Down,4,2.09
+2025-11-10,6,Cleansing Wildfire,4,2.09
+2025-11-10,7,Drossforge Bridge,4,2.09
+2025-11-10,8,Fanatical Offering,4,2.09
+2025-11-10,9,God-Pharaoh's Faithful,4,2.09
+2025-11-10,10,Hydroblast,4,2.09
+2025-11-17,1,Cast Down,12,4.71
+2025-11-17,2,Fanatical Offering,12,4.71
+2025-11-17,3,Ichor Wellspring,12,4.71
+2025-11-17,4,Weather the Storm,11,4.31
+2025-11-17,5,Nihil Spellbomb,10,3.92
+2025-11-17,6,Troublemaker Ouphe,9,3.53
+2025-11-17,7,Defile,8,3.14
+2025-11-17,8,Khalni Garden,8,3.14
+2025-11-17,9,Tithing Blade,8,3.14
+2025-11-17,10,Eviscerator's Insight,7,2.75
+2025-11-24,1,Cast Down,14,3.76
+2025-11-24,2,Fanatical Offering,12,3.23
+2025-11-24,3,Ichor Wellspring,12,3.23
+2025-11-24,4,Nihil Spellbomb,12,3.23
+2025-11-24,5,Weather the Storm,11,2.96
+2025-11-24,6,Troublemaker Ouphe,9,2.42
+2025-11-24,7,Battle Screech,8,2.15
+2025-11-24,8,Defile,8,2.15
+2025-11-24,9,Dust to Dust,8,2.15
+2025-11-24,10,Khalni Garden,8,2.15
+2025-12-08,1,Khalni Garden,12,3.23
+2025-12-08,2,Cast Down,10,2.70
+2025-12-08,3,Defile,8,2.16
+2025-12-08,4,Fanatical Offering,8,2.16
+2025-12-08,5,Ichor Wellspring,8,2.16
+2025-12-08,6,Nihil Spellbomb,8,2.16
+2025-12-08,7,Sneaky Snacker,8,2.16
+2025-12-08,8,Snuff Out,8,2.16
+2025-12-08,9,Tithing Blade,8,2.16
+2025-12-08,10,Troublemaker Ouphe,8,2.16
+2025-12-22,1,Faithless Looting,8,4.40
+2025-12-22,2,Fiery Temper,8,4.40
+2025-12-22,3,Grab the Prize,8,4.40
+2025-12-22,4,Highway Robbery,8,4.40
+2025-12-22,5,Lightning Bolt,8,4.40
+2025-12-22,6,Pyroblast,8,4.40
+2025-12-22,7,Sneaky Snacker,8,4.40
+2025-12-22,8,Voldaren Epicure,8,4.40
+2025-12-22,9,Cast into the Fire,6,3.30
+2025-12-22,10,Alms of the Vein,4,2.20
+2025-12-29,1,Lightning Bolt,12,4.94
+2025-12-29,2,Voldaren Epicure,12,4.94
+2025-12-29,3,Cast into the Fire,9,3.70
+2025-12-29,4,Faithless Looting,8,3.29
+2025-12-29,5,Fiery Temper,8,3.29
+2025-12-29,6,Grab the Prize,8,3.29
+2025-12-29,7,Highway Robbery,8,3.29
+2025-12-29,8,Pyroblast,8,3.29
+2025-12-29,9,Sneaky Snacker,8,3.29
+2025-12-29,10,Relic of Progenitus,7,2.88
+2026-01-12,1,Lightning Bolt,8,4.52
+2026-01-12,2,Sneaky Snacker,8,4.52
+2026-01-12,3,Voldaren Epicure,8,4.52
+2026-01-12,4,Cast into the Fire,6,3.39
+2026-01-12,5,Alms of the Vein,4,2.26
+2026-01-12,6,Brainstorm,4,2.26
+2026-01-12,7,Burning-Tree Emissary,4,2.26
+2026-01-12,8,Clockwork Percussionist,4,2.26
+2026-01-12,9,Counterspell,4,2.26
+2026-01-12,10,Faithless Looting,4,2.26
+2026-01-19,1,Counterspell,12,5.11
+2026-01-19,2,Annul,9,3.83
+2026-01-19,3,Blue Elemental Blast,9,3.83
+2026-01-19,4,Brinebarrow Intruder,8,3.40
+2026-01-19,5,Faerie Miscreant,8,3.40
+2026-01-19,6,Faerie Seer,8,3.40
+2026-01-19,7,Hydroblast,8,3.40
+2026-01-19,8,Moon-Circuit Hacker,8,3.40
+2026-01-19,9,Ninja of the Deep Hours,8,3.40
+2026-01-19,10,Of One Mind,8,3.40
+2026-02-02,1,Counterspell,16,6.87
+2026-02-02,2,Annul,13,5.58
+2026-02-02,3,Hydroblast,12,5.15
+2026-02-02,4,Blue Elemental Blast,11,4.72
+2026-02-02,5,Dispel,9,3.86
+2026-02-02,6,Brainstorm,8,3.43
+2026-02-02,7,Brinebarrow Intruder,8,3.43
+2026-02-02,8,Faerie Miscreant,8,3.43
+2026-02-02,9,Faerie Seer,8,3.43
+2026-02-02,10,Lórien Revealed,8,3.43
+2026-02-09,1,Counterspell,12,5.02
+2026-02-09,2,Annul,10,4.18
+2026-02-09,3,Blue Elemental Blast,10,4.18
+2026-02-09,4,Dispel,9,3.77
+2026-02-09,5,Brinebarrow Intruder,8,3.35
+2026-02-09,6,Faerie Miscreant,8,3.35
+2026-02-09,7,Faerie Seer,8,3.35
+2026-02-09,8,Hydroblast,8,3.35
+2026-02-09,9,Moon-Circuit Hacker,8,3.35
+2026-02-09,10,Ninja of the Deep Hours,8,3.35
+2026-02-16,1,Relic of Progenitus,7,3.76
+2026-02-16,2,Annul,4,2.15
+2026-02-16,3,Brainstorm,4,2.15
+2026-02-16,4,Burning-Tree Emissary,4,2.15
+2026-02-16,5,Cast Down,4,2.15
+2026-02-16,6,Clockwork Percussionist,4,2.15
+2026-02-16,7,Counterspell,4,2.15
+2026-02-16,8,Cryptic Serpent,4,2.15
+2026-02-16,9,Defile,4,2.15
+2026-02-16,10,Delver of Secrets,4,2.15
+2026-02-23,1,Relic of Progenitus,7,2.30
+2026-02-23,2,Abundant Growth,4,1.32
+2026-02-23,3,Annul,4,1.32
+2026-02-23,4,Armadillo Cloak,4,1.32
+2026-02-23,5,Avenging Hunter,4,1.32
+2026-02-23,6,Battle Screech,4,1.32
+2026-02-23,7,Brainstorm,4,1.32
+2026-02-23,8,Burning-Tree Emissary,4,1.32
+2026-02-23,9,Cast Down,4,1.32
+2026-02-23,10,Clockwork Percussionist,4,1.32
+2026-03-02,1,Avenging Hunter,7,2.22
+2026-03-02,2,Relic of Progenitus,7,2.22
+2026-03-02,3,Generous Ent,5,1.59
+2026-03-02,4,Abundant Growth,4,1.27
+2026-03-02,5,Armadillo Cloak,4,1.27
+2026-03-02,6,Balustrade Spy,4,1.27
+2026-03-02,7,Battle Screech,4,1.27
+2026-03-02,8,Burning-Tree Emissary,4,1.27
+2026-03-02,9,Cast Down,4,1.27
+2026-03-02,10,Clockwork Percussionist,4,1.27
+2026-03-16,1,Avenging Hunter,6,2.43
+2026-03-16,2,Breath Weapon,5,2.02
+2026-03-16,3,Generous Ent,5,2.02
+2026-03-16,4,Abundant Growth,4,1.62
+2026-03-16,5,Armadillo Cloak,4,1.62
+2026-03-16,6,Balustrade Spy,4,1.62
+2026-03-16,7,Battle Screech,4,1.62
+2026-03-16,8,Brainstorm,4,1.62
+2026-03-16,9,Counterspell,4,1.62
+2026-03-16,10,Dust to Dust,4,1.62
+2026-03-23,1,Pyroblast,7,3.55
+2026-03-23,2,Breath Weapon,5,2.54
+2026-03-23,3,Balustrade Spy,4,2.03
+2026-03-23,4,Brainstorm,4,2.03
+2026-03-23,5,Cast Down,4,2.03
+2026-03-23,6,Cleansing Wildfire,4,2.03
+2026-03-23,7,Counterspell,4,2.03
+2026-03-23,8,Drossforge Bridge,4,2.03
+2026-03-23,9,Generous Ent,4,2.03
+2026-03-23,10,Land Grant,4,2.03
+2026-03-30,1,Brainstorm,8,4.30
+2026-03-30,2,Counterspell,8,4.30
+2026-03-30,3,Lórien Revealed,8,4.30
+2026-03-30,4,Tolarian Terror,8,4.30
+2026-03-30,5,Pyroblast,7,3.76
+2026-03-30,6,Hydroblast,6,3.23
+2026-03-30,7,Nihil Spellbomb,6,3.23
+2026-03-30,8,Annul,5,2.69
+2026-03-30,9,Breath Weapon,5,2.69
+2026-03-30,10,Cast Down,5,2.69
+2026-04-27,1,Annul,4,3.33
+2026-04-27,2,Blue Elemental Blast,4,3.33
+2026-04-27,3,Brainstorm,4,3.33
+2026-04-27,4,Burning-Tree Emissary,4,3.33
+2026-04-27,5,Clockwork Percussionist,4,3.33
+2026-04-27,6,Counterspell,4,3.33
+2026-04-27,7,Cryptic Serpent,4,3.33
+2026-04-27,8,Deem Inferior,4,3.33
+2026-04-27,9,Delver of Secrets,4,3.33
+2026-04-27,10,Galvanic Blast,4,3.33
+2026-05-04,1,Burning-Tree Emissary,8,4.42
+2026-05-04,2,Clockwork Percussionist,8,4.42
+2026-05-04,3,Galvanic Blast,8,4.42
+2026-05-04,4,Goblin Bushwhacker,8,4.42
+2026-05-04,5,Goblin Tomb Raider,8,4.42
+2026-05-04,6,Great Furnace,8,4.42
+2026-05-04,7,Lightning Bolt,8,4.42
+2026-05-04,8,Rally at the Hornburg,8,4.42
+2026-05-04,9,Voldaren Epicure,8,4.42
+2026-05-04,10,Experimental Synthesizer,6,3.31
+2026-05-18,1,Lightning Bolt,12,5.04
+2026-05-18,2,Voldaren Epicure,12,5.04
+2026-05-18,3,Relic of Progenitus,9,3.78
+2026-05-18,4,Burning-Tree Emissary,8,3.36
+2026-05-18,5,Clockwork Percussionist,8,3.36
+2026-05-18,6,Galvanic Blast,8,3.36
+2026-05-18,7,Goblin Bushwhacker,8,3.36
+2026-05-18,8,Goblin Tomb Raider,8,3.36
+2026-05-18,9,Great Furnace,8,3.36
+2026-05-18,10,Pyroblast,8,3.36
+2026-05-25,1,Lightning Bolt,12,6.94
+2026-05-25,2,Voldaren Epicure,12,6.94
+2026-05-25,3,Faithless Looting,8,4.62
+2026-05-25,4,Fiery Temper,8,4.62
+2026-05-25,5,Grab the Prize,8,4.62
+2026-05-25,6,Highway Robbery,8,4.62
+2026-05-25,7,Sneaky Snacker,8,4.62
+2026-05-25,8,Pyroblast,6,3.47
+2026-05-25,9,Relic of Progenitus,6,3.47
+2026-05-25,10,Smash to Smithereens,6,3.47
+2026-06-01,1,Faithless Looting,12,7.19
+2026-06-01,2,Fiery Temper,12,7.19
+2026-06-01,3,Grab the Prize,12,7.19
+2026-06-01,4,Highway Robbery,12,7.19
+2026-06-01,5,Lightning Bolt,12,7.19
+2026-06-01,6,Sneaky Snacker,12,7.19
+2026-06-01,7,Electrickery,8,4.79
+2026-06-01,8,Guttersnipe,8,4.79
+2026-06-01,9,Kessig Flamebreather,8,4.79
+2026-06-01,10,Lava Dart,8,4.79
+2026-06-08,1,Faithless Looting,12,4.98
+2026-06-08,2,Fiery Temper,12,4.98
+2026-06-08,3,Grab the Prize,12,4.98
+2026-06-08,4,Highway Robbery,12,4.98
+2026-06-08,5,Lightning Bolt,12,4.98
+2026-06-08,6,Pyroblast,12,4.98
+2026-06-08,7,Sneaky Snacker,12,4.98
+2026-06-08,8,Electrickery,8,3.32
+2026-06-08,9,Guttersnipe,8,3.32
+2026-06-08,10,Kessig Flamebreather,8,3.32
+2026-06-15,1,Electrickery,8,3.12
+2026-06-15,2,Faithless Looting,8,3.12
+2026-06-15,3,Fiery Temper,8,3.12
+2026-06-15,4,Grab the Prize,8,3.12
+2026-06-15,5,Highway Robbery,8,3.12
+2026-06-15,6,Lightning Bolt,8,3.12
+2026-06-15,7,Pyroblast,8,3.12
+2026-06-15,8,Relic of Progenitus,8,3.12
+2026-06-15,9,Sneaky Snacker,8,3.12
+2026-06-15,10,Extract a Confession,6,2.34
+2026-06-22,1,Pyroblast,11,4.09
+2026-06-22,2,Relic of Progenitus,8,2.97
+2026-06-22,3,Sneaky Snacker,8,2.97
+2026-06-22,4,Lightning Bolt,6,2.23
+2026-06-22,5,Faithless Looting,5,1.86
+2026-06-22,6,Basilisk Gate,4,1.49
+2026-06-22,7,Bitter Reunion,4,1.49
+2026-06-22,8,Bramble Wurm,4,1.49
+2026-06-22,9,Breath Weapon,4,1.49
+2026-06-22,10,Candy Trail,4,1.49
+2026-06-29,1,Hydroblast,10,3.00
+2026-06-29,2,Brainstorm,8,2.40
+2026-06-29,3,Counterspell,8,2.40
+2026-06-29,4,Lórien Revealed,8,2.40
+2026-06-29,5,Sneaky Snacker,8,2.40
+2026-06-29,6,Snuff Out,8,2.40
+2026-06-29,7,Blue Elemental Blast,7,2.10
+2026-06-29,8,Pyroblast,7,2.10
+2026-06-29,9,Annul,6,1.80
+2026-06-29,10,Relic of Progenitus,6,1.80
+2026-07-13,1,Brainstorm,12,4.86
+2026-07-13,2,Counterspell,12,4.86
+2026-07-13,3,Lórien Revealed,12,4.86
+2026-07-13,4,Snuff Out,12,4.86
+2026-07-13,5,Annul,9,3.64
+2026-07-13,6,Blue Elemental Blast,9,3.64
+2026-07-13,7,Augur of Bolas,8,3.24
+2026-07-13,8,Faerie Seer,8,3.24
+2026-07-13,9,Hydroblast,8,3.24
+2026-07-13,10,Sneaky Snacker,8,3.24
+2026-07-20,1,Brainstorm,12,4.03
+2026-07-20,2,Counterspell,12,4.03
+2026-07-20,3,Lórien Revealed,12,4.03
+2026-07-20,4,Snuff Out,12,4.03
+2026-07-20,5,Relic of Progenitus,10,3.36
+2026-07-20,6,Annul,9,3.02
+2026-07-20,7,Blue Elemental Blast,9,3.02
+2026-07-20,8,Augur of Bolas,8,2.68
+2026-07-20,9,Faerie Seer,8,2.68
+2026-07-20,10,Hydroblast,8,2.68
+2026-08-03,1,Relic of Progenitus,8,3.29
+2026-08-03,2,Weather the Storm,8,3.29
+2026-08-03,3,Cast Down,6,2.47
+2026-08-03,4,Avenging Hunter,5,2.06
+2026-08-03,5,Snuff Out,5,2.06
+2026-08-03,6,Arbor Elf,4,1.65
+2026-08-03,7,Augur of Bolas,4,1.65
+2026-08-03,8,Blue Elemental Blast,4,1.65
+2026-08-03,9,Boarding Party,4,1.65
+2026-08-03,10,Bojuka Bog,4,1.65
+2026-08-17,1,Blue Elemental Blast,4,3.31
+2026-08-17,2,Brinebarrow Intruder,4,3.31
+2026-08-17,3,Cast Down,4,3.31
+2026-08-17,4,Counterspell,4,3.31
+2026-08-17,5,Cryoshatter,4,3.31
+2026-08-17,6,Eviscerator's Insight,4,3.31
+2026-08-17,7,Faerie Miscreant,4,3.31
+2026-08-17,8,Faerie Seer,4,3.31
+2026-08-17,9,Fanatical Offering,4,3.31
+2026-08-17,10,Ichor Wellspring,4,3.31
+2026-08-24,1,Blue Elemental Blast,4,2.20
+2026-08-24,2,Brinebarrow Intruder,4,2.20
+2026-08-24,3,Burning-Tree Emissary,4,2.20
+2026-08-24,4,Cast Down,4,2.20
+2026-08-24,5,Cast into the Fire,4,2.20
+2026-08-24,6,Clockwork Percussionist,4,2.20
+2026-08-24,7,Counterspell,4,2.20
+2026-08-24,8,Cryoshatter,4,2.20
+2026-08-24,9,Eviscerator's Insight,4,2.20
+2026-08-24,10,Faerie Miscreant,4,2.20
+2026-08-31,1,Cast into the Fire,6,3.41
+2026-08-31,2,Relic of Progenitus,6,3.41
+2026-08-31,3,Arbor Elf,4,2.27
+2026-08-31,4,Blue Elemental Blast,4,2.27
+2026-08-31,5,Boarding Party,4,2.27
+2026-08-31,6,Brinebarrow Intruder,4,2.27
+2026-08-31,7,Burning-Tree Emissary,4,2.27
+2026-08-31,8,Clockwork Percussionist,4,2.27
+2026-08-31,9,Counterspell,4,2.27
+2026-08-31,10,Cryoshatter,4,2.27
+2026-09-14,1,Cast into the Fire,6,3.33
+2026-09-14,2,Relic of Progenitus,6,3.33
+2026-09-14,3,Annul,4,2.22
+2026-09-14,4,Arbor Elf,4,2.22
+2026-09-14,5,Boarding Party,4,2.22
+2026-09-14,6,Brainstorm,4,2.22
+2026-09-14,7,Burning-Tree Emissary,4,2.22
+2026-09-14,8,Clockwork Percussionist,4,2.22
+2026-09-14,9,Counterspell,4,2.22
+2026-09-14,10,Cryptic Serpent,4,2.22
+2026-09-28,1,Brainstorm,8,6.61
+2026-09-28,2,Counterspell,8,6.61
+2026-09-28,3,Lórien Revealed,8,6.61
+2026-09-28,4,Annul,7,5.79
+2026-09-28,5,Dispel,6,4.96
+2026-09-28,6,Hydroblast,6,4.96
+2026-09-28,7,Baleful Strix,4,3.31
+2026-09-28,8,Blue Elemental Blast,4,3.31
+2026-09-28,9,Cryptic Serpent,4,3.31
+2026-09-28,10,Gut Shot,4,3.31
+2026-10-05,1,Brainstorm,12,5.06
+2026-10-05,2,Counterspell,12,5.06
+2026-10-05,3,Lórien Revealed,12,5.06
+2026-10-05,4,Annul,11,4.64
+2026-10-05,5,Baleful Strix,8,3.38
+2026-10-05,6,Blue Elemental Blast,8,3.38
+2026-10-05,7,Dispel,8,3.38
+2026-10-05,8,Hydroblast,8,3.38
+2026-10-05,9,Snuff Out,8,3.38
+2026-10-05,10,Relic of Progenitus,7,2.95
+2026-10-12,1,Baleful Strix,12,3.92
+2026-10-12,2,Blue Elemental Blast,12,3.92
+2026-10-12,3,Counterspell,12,3.92
+2026-10-12,4,Lórien Revealed,12,3.92
+2026-10-12,5,Snuff Out,12,3.92
+2026-10-12,6,Annul,11,3.59
+2026-10-12,7,Brainstorm,11,3.59
+2026-10-12,8,Spellstutter Sprite,11,3.59
+2026-10-12,9,Faerie Seer,9,2.94
+2026-10-12,10,Relic of Progenitus,9,2.94
+2026-10-26,1,Cast Down,9,2.88
+2026-10-26,2,Snuff Out,9,2.88
+2026-10-26,3,Annul,8,2.56
+2026-10-26,4,Baleful Strix,8,2.56
+2026-10-26,5,Blue Elemental Blast,8,2.56
+2026-10-26,6,Counterspell,8,2.56
+2026-10-26,7,Lórien Revealed,8,2.56
+2026-10-26,8,Pyroblast,8,2.56
+2026-10-26,9,Brainstorm,7,2.24
+2026-10-26,10,Relic of Progenitus,7,2.24
+2026-11-09,1,Cast Down,8,4.21
+2026-11-09,2,Defile,8,4.21
+2026-11-09,3,Eviscerator's Insight,8,4.21
+2026-11-09,4,Fanatical Offering,8,4.21
+2026-11-09,5,Ichor Wellspring,8,4.21
+2026-11-09,6,Rancid Earth,8,4.21
+2026-11-09,7,Weather the Storm,8,4.21
+2026-11-09,8,Crypt Rats,7,3.68
+2026-11-09,9,Khalni Garden,7,3.68
+2026-11-09,10,Nihil Spellbomb,7,3.68
+2026-11-23,1,Blue Elemental Blast,8,4.35
+2026-11-23,2,Cast Down,7,3.80
+2026-11-23,3,Plunder the Trollshaws,5,2.72
+2026-11-23,4,Snuff Out,5,2.72
+2026-11-23,5,Annul,4,2.17
+2026-11-23,6,Baleful Strix,4,2.17
+2026-11-23,7,Barrels of Blasting Jelly,4,2.17
+2026-11-23,8,Bonder's Ornament,4,2.17
+2026-11-23,9,Bramble Wurm,4,2.17
+2026-11-23,10,Breath Weapon,4,2.17

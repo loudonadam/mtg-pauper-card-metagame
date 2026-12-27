@@ -1,0 +1,19 @@
+# Large data artifacts (regenerate via the numbered pipeline scripts; see README)
+pauper.db
+period_event_cards.csv
+scryfall_oracle_cards.jsonl
+card_meta.json
+scryfall_oracle_cards.json
+
+# Caches / build artifacts
+cache/
+__pycache__/
+*.pyc
+
+# Stray / local-only files
+nul
+__jscheck.js
+fetch_log.txt
+
+# Local AI-enabled dashboard (index.html is the public, AI-free version)
+dashboard_meta.html

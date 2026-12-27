@@ -1,0 +1,1981 @@
+week,rank,card,copies,pct_of_total
+2021-11-22,1,Blue Elemental Blast,107,2.51
+2021-11-22,2,Galvanic Blast,104,2.44
+2021-11-22,3,Chromatic Star,100,2.34
+2021-11-22,4,Disciple of the Vault,98,2.30
+2021-11-22,5,Great Furnace,97,2.27
+2021-11-22,6,Atog,96,2.25
+2021-11-22,7,Myr Enforcer,96,2.25
+2021-11-22,8,Vault of Whispers,96,2.25
+2021-11-22,9,Ichor Wellspring,93,2.18
+2021-11-22,10,Prophetic Prism,91,2.13
+2021-11-29,1,Galvanic Blast,244,2.30
+2021-11-29,2,Chromatic Star,204,1.92
+2021-11-29,3,Great Furnace,203,1.92
+2021-11-29,4,Disciple of the Vault,201,1.90
+2021-11-29,5,Atog,200,1.89
+2021-11-29,6,Myr Enforcer,200,1.89
+2021-11-29,7,Vault of Whispers,199,1.88
+2021-11-29,8,Ichor Wellspring,198,1.87
+2021-11-29,9,Deadly Dispute,195,1.84
+2021-11-29,10,Blue Elemental Blast,193,1.82
+2021-12-06,1,Galvanic Blast,324,2.19
+2021-12-06,2,Blue Elemental Blast,285,1.93
+2021-12-06,3,Chromatic Star,280,1.89
+2021-12-06,4,Disciple of the Vault,275,1.86
+2021-12-06,5,Great Furnace,275,1.86
+2021-12-06,6,Ichor Wellspring,273,1.85
+2021-12-06,7,Atog,272,1.84
+2021-12-06,8,Myr Enforcer,272,1.84
+2021-12-06,9,Deadly Dispute,269,1.82
+2021-12-06,10,Vault of Whispers,269,1.82
+2021-12-13,1,Galvanic Blast,420,2.21
+2021-12-13,2,Blue Elemental Blast,361,1.90
+2021-12-13,3,Chromatic Star,360,1.89
+2021-12-13,4,Ichor Wellspring,360,1.89
+2021-12-13,5,Great Furnace,354,1.86
+2021-12-13,6,Disciple of the Vault,351,1.85
+2021-12-13,7,Deadly Dispute,349,1.83
+2021-12-13,8,Atog,348,1.83
+2021-12-13,9,Myr Enforcer,348,1.83
+2021-12-13,10,Vault of Whispers,343,1.80
+2021-12-20,1,Galvanic Blast,400,2.11
+2021-12-20,2,Pyroblast,372,1.96
+2021-12-20,3,Ichor Wellspring,350,1.84
+2021-12-20,4,Blue Elemental Blast,349,1.84
+2021-12-20,5,Chromatic Star,344,1.81
+2021-12-20,6,Deadly Dispute,339,1.79
+2021-12-20,7,Great Furnace,337,1.77
+2021-12-20,8,Gorilla Shaman,332,1.75
+2021-12-20,9,Disciple of the Vault,329,1.73
+2021-12-20,10,Atog,328,1.73
+2021-12-27,1,Galvanic Blast,344,2.03
+2021-12-27,2,Blue Elemental Blast,338,2.00
+2021-12-27,3,Pyroblast,338,2.00
+2021-12-27,4,Ichor Wellspring,325,1.92
+2021-12-27,5,Chromatic Star,324,1.92
+2021-12-27,6,Gorilla Shaman,324,1.92
+2021-12-27,7,Deadly Dispute,310,1.83
+2021-12-27,8,Great Furnace,308,1.82
+2021-12-27,9,Disciple of the Vault,298,1.76
+2021-12-27,10,Atog,296,1.75
+2022-01-03,1,Galvanic Blast,347,2.05
+2022-01-03,2,Ichor Wellspring,341,2.01
+2022-01-03,3,Pyroblast,338,2.00
+2022-01-03,4,Chromatic Star,335,1.98
+2022-01-03,5,Gorilla Shaman,327,1.93
+2022-01-03,6,Blue Elemental Blast,320,1.89
+2022-01-03,7,Great Furnace,318,1.88
+2022-01-03,8,Deadly Dispute,312,1.84
+2022-01-03,9,Atog,300,1.77
+2022-01-03,10,Disciple of the Vault,300,1.77
+2022-01-10,1,Gorilla Shaman,332,1.98
+2022-01-10,2,Blue Elemental Blast,329,1.96
+2022-01-10,3,Chromatic Star,323,1.92
+2022-01-10,4,Ichor Wellspring,322,1.92
+2022-01-10,5,Galvanic Blast,317,1.89
+2022-01-10,6,Great Furnace,305,1.82
+2022-01-10,7,Pyroblast,303,1.80
+2022-01-10,8,Deadly Dispute,292,1.74
+2022-01-10,9,Atog,288,1.71
+2022-01-10,10,Disciple of the Vault,288,1.71
+2022-01-17,1,Lightning Bolt,308,1.85
+2022-01-17,2,Blue Elemental Blast,290,1.74
+2022-01-17,3,Chromatic Star,289,1.74
+2022-01-17,4,Ichor Wellspring,287,1.73
+2022-01-17,5,Preordain,283,1.70
+2022-01-17,6,Galvanic Blast,281,1.69
+2022-01-17,7,Red Elemental Blast,277,1.67
+2022-01-17,8,Great Furnace,267,1.61
+2022-01-17,9,Pyroblast,267,1.61
+2022-01-17,10,Deadly Dispute,265,1.59
+2022-01-24,1,Lightning Bolt,277,1.92
+2022-01-24,2,Preordain,260,1.81
+2022-01-24,3,Counterspell,241,1.67
+2022-01-24,4,Red Elemental Blast,235,1.63
+2022-01-24,5,Ichor Wellspring,231,1.60
+2022-01-24,6,Chromatic Star,228,1.58
+2022-01-24,7,Blue Elemental Blast,227,1.58
+2022-01-24,8,Galvanic Blast,225,1.56
+2022-01-24,9,Ash Barrens,221,1.54
+2022-01-24,10,Great Furnace,216,1.50
+2022-01-31,1,Lightning Bolt,269,1.88
+2022-01-31,2,Preordain,267,1.87
+2022-01-31,3,Counterspell,262,1.83
+2022-01-31,4,Ash Barrens,239,1.67
+2022-01-31,5,Pyroblast,219,1.53
+2022-01-31,6,Chromatic Star,217,1.52
+2022-01-31,7,Red Elemental Blast,215,1.50
+2022-01-31,8,Blue Elemental Blast,214,1.49
+2022-01-31,9,Galvanic Blast,214,1.49
+2022-01-31,10,Spellstutter Sprite,212,1.48
+2022-02-07,1,Lightning Bolt,266,1.86
+2022-02-07,2,Counterspell,264,1.84
+2022-02-07,3,Pyroblast,245,1.71
+2022-02-07,4,Preordain,243,1.70
+2022-02-07,5,Galvanic Blast,228,1.59
+2022-02-07,6,Spellstutter Sprite,224,1.56
+2022-02-07,7,Ash Barrens,217,1.52
+2022-02-07,8,Deadly Dispute,207,1.45
+2022-02-07,9,Chromatic Star,205,1.43
+2022-02-07,10,Blue Elemental Blast,204,1.42
+2022-02-14,1,Galvanic Blast,296,2.04
+2022-02-14,2,Pyroblast,291,2.01
+2022-02-14,3,Great Furnace,268,1.85
+2022-02-14,4,Chromatic Star,259,1.79
+2022-02-14,5,Deadly Dispute,258,1.78
+2022-02-14,6,Lightning Bolt,242,1.67
+2022-02-14,7,Counterspell,237,1.63
+2022-02-14,8,Ichor Wellspring,235,1.62
+2022-02-14,9,Vault of Whispers,225,1.55
+2022-02-14,10,Myr Enforcer,208,1.43
+2022-02-21,1,Galvanic Blast,372,2.22
+2022-02-21,2,Great Furnace,354,2.12
+2022-02-21,3,Pyroblast,351,2.10
+2022-02-21,4,Chromatic Star,348,2.08
+2022-02-21,5,Deadly Dispute,342,2.04
+2022-02-21,6,Ichor Wellspring,303,1.81
+2022-02-21,7,Vault of Whispers,287,1.72
+2022-02-21,8,Lightning Bolt,265,1.58
+2022-02-21,9,Myr Enforcer,260,1.55
+2022-02-21,10,Experimental Synthesizer,256,1.53
+2022-02-28,1,Galvanic Blast,388,2.32
+2022-02-28,2,Great Furnace,373,2.23
+2022-02-28,3,Chromatic Star,348,2.08
+2022-02-28,4,Deadly Dispute,344,2.05
+2022-02-28,5,Pyroblast,341,2.04
+2022-02-28,6,Experimental Synthesizer,337,2.01
+2022-02-28,7,Ichor Wellspring,310,1.85
+2022-02-28,8,Vault of Whispers,275,1.64
+2022-02-28,9,Lightning Bolt,271,1.62
+2022-02-28,10,Duress,262,1.56
+2022-03-07,1,Galvanic Blast,376,2.25
+2022-03-07,2,Great Furnace,355,2.13
+2022-03-07,3,Experimental Synthesizer,338,2.02
+2022-03-07,4,Pyroblast,333,1.99
+2022-03-07,5,Chromatic Star,328,1.96
+2022-03-07,6,Deadly Dispute,323,1.93
+2022-03-07,7,Ichor Wellspring,310,1.86
+2022-03-07,8,Lightning Bolt,277,1.66
+2022-03-07,9,Vault of Whispers,256,1.53
+2022-03-07,10,Duress,251,1.50
+2022-03-14,1,Galvanic Blast,372,2.24
+2022-03-14,2,Great Furnace,344,2.07
+2022-03-14,3,Ichor Wellspring,335,2.01
+2022-03-14,4,Pyroblast,312,1.88
+2022-03-14,5,Experimental Synthesizer,311,1.87
+2022-03-14,6,Deadly Dispute,308,1.85
+2022-03-14,7,Chromatic Star,305,1.83
+2022-03-14,8,Lightning Bolt,270,1.62
+2022-03-14,9,Vault of Whispers,244,1.47
+2022-03-14,10,Drossforge Bridge,234,1.41
+2022-03-21,1,Galvanic Blast,376,2.26
+2022-03-21,2,Ichor Wellspring,372,2.24
+2022-03-21,3,Great Furnace,334,2.01
+2022-03-21,4,Pyroblast,305,1.83
+2022-03-21,5,Lightning Bolt,295,1.77
+2022-03-21,6,Deadly Dispute,288,1.73
+2022-03-21,7,Experimental Synthesizer,280,1.68
+2022-03-21,8,Chromatic Star,270,1.62
+2022-03-21,9,Drossforge Bridge,235,1.41
+2022-03-21,10,Preordain,235,1.41
+2022-03-28,1,Galvanic Blast,368,2.22
+2022-03-28,2,Ichor Wellspring,365,2.21
+2022-03-28,3,Great Furnace,324,1.96
+2022-03-28,4,Pyroblast,316,1.91
+2022-03-28,5,Lightning Bolt,310,1.87
+2022-03-28,6,Deadly Dispute,263,1.59
+2022-03-28,7,Experimental Synthesizer,253,1.53
+2022-03-28,8,Preordain,253,1.53
+2022-03-28,9,Chromatic Star,242,1.46
+2022-03-28,10,Drossforge Bridge,233,1.41
+2022-04-04,1,Ichor Wellspring,343,2.36
+2022-04-04,2,Galvanic Blast,333,2.29
+2022-04-04,3,Great Furnace,305,2.10
+2022-04-04,4,Pyroblast,287,1.97
+2022-04-04,5,Lightning Bolt,285,1.96
+2022-04-04,6,Deadly Dispute,255,1.75
+2022-04-04,7,Chromatic Star,231,1.59
+2022-04-04,8,Experimental Synthesizer,227,1.56
+2022-04-04,9,Drossforge Bridge,226,1.55
+2022-04-04,10,Preordain,221,1.52
+2022-04-11,1,Lightning Bolt,345,2.39
+2022-04-11,2,Galvanic Blast,302,2.09
+2022-04-11,3,Ichor Wellspring,291,2.01
+2022-04-11,4,Great Furnace,266,1.84
+2022-04-11,5,Pyroblast,261,1.81
+2022-04-11,6,Preordain,239,1.65
+2022-04-11,7,Deadly Dispute,219,1.52
+2022-04-11,8,Drossforge Bridge,219,1.52
+2022-04-11,9,Ash Barrens,216,1.49
+2022-04-11,10,Counterspell,205,1.42
+2022-04-18,1,Lightning Bolt,322,2.25
+2022-04-18,2,Preordain,306,2.14
+2022-04-18,3,Ash Barrens,260,1.82
+2022-04-18,4,Galvanic Blast,251,1.76
+2022-04-18,5,Counterspell,246,1.72
+2022-04-18,6,Pyroblast,228,1.59
+2022-04-18,7,Great Furnace,216,1.51
+2022-04-18,8,Dust to Dust,213,1.49
+2022-04-18,9,Ichor Wellspring,210,1.47
+2022-04-18,10,Spellstutter Sprite,208,1.45
+2022-04-25,1,Lightning Bolt,329,2.28
+2022-04-25,2,Preordain,304,2.11
+2022-04-25,3,Ash Barrens,285,1.98
+2022-04-25,4,Galvanic Blast,267,1.85
+2022-04-25,5,Counterspell,242,1.68
+2022-04-25,6,Drossforge Bridge,232,1.61
+2022-04-25,7,Great Furnace,229,1.59
+2022-04-25,8,Ichor Wellspring,219,1.52
+2022-04-25,9,Pyroblast,217,1.51
+2022-04-25,10,Spellstutter Sprite,208,1.44
+2022-05-02,1,Lightning Bolt,382,2.32
+2022-05-02,2,Preordain,328,1.99
+2022-05-02,3,Galvanic Blast,326,1.98
+2022-05-02,4,Ash Barrens,316,1.92
+2022-05-02,5,Counterspell,275,1.67
+2022-05-02,6,Drossforge Bridge,266,1.62
+2022-05-02,7,Great Furnace,266,1.62
+2022-05-02,8,Ichor Wellspring,264,1.60
+2022-05-02,9,Spellstutter Sprite,240,1.46
+2022-05-02,10,Pyroblast,238,1.45
+2022-05-09,1,Galvanic Blast,405,2.17
+2022-05-09,2,Lightning Bolt,372,1.99
+2022-05-09,3,Great Furnace,358,1.91
+2022-05-09,4,Ichor Wellspring,349,1.87
+2022-05-09,5,Preordain,341,1.82
+2022-05-09,6,Ash Barrens,325,1.74
+2022-05-09,7,Drossforge Bridge,325,1.74
+2022-05-09,8,Vault of Whispers,295,1.58
+2022-05-09,9,Deadly Dispute,291,1.56
+2022-05-09,10,Counterspell,276,1.48
+2022-05-16,1,Galvanic Blast,435,2.31
+2022-05-16,2,Ichor Wellspring,407,2.16
+2022-05-16,3,Great Furnace,396,2.10
+2022-05-16,4,Drossforge Bridge,361,1.91
+2022-05-16,5,Lightning Bolt,361,1.91
+2022-05-16,6,Deadly Dispute,348,1.84
+2022-05-16,7,Vault of Whispers,334,1.77
+2022-05-16,8,Chromatic Star,316,1.67
+2022-05-16,9,Preordain,297,1.57
+2022-05-16,10,Ash Barrens,293,1.55
+2022-05-23,1,Galvanic Blast,419,2.22
+2022-05-23,2,Ichor Wellspring,411,2.17
+2022-05-23,3,Great Furnace,409,2.16
+2022-05-23,4,Deadly Dispute,361,1.91
+2022-05-23,5,Drossforge Bridge,354,1.87
+2022-05-23,6,Chromatic Star,340,1.80
+2022-05-23,7,Vault of Whispers,337,1.78
+2022-05-23,8,Lightning Bolt,328,1.73
+2022-05-23,9,Preordain,297,1.57
+2022-05-23,10,Pyroblast,287,1.52
+2022-05-30,1,Great Furnace,414,2.19
+2022-05-30,2,Ichor Wellspring,393,2.08
+2022-05-30,3,Galvanic Blast,371,1.97
+2022-05-30,4,Deadly Dispute,363,1.92
+2022-05-30,5,Chromatic Star,348,1.84
+2022-05-30,6,Drossforge Bridge,344,1.82
+2022-05-30,7,Vault of Whispers,329,1.74
+2022-05-30,8,Gorilla Shaman,312,1.65
+2022-05-30,9,Lightning Bolt,309,1.64
+2022-05-30,10,Preordain,302,1.60
+2022-06-06,1,Great Furnace,325,1.96
+2022-06-06,2,Ichor Wellspring,305,1.84
+2022-06-06,3,Lightning Bolt,299,1.80
+2022-06-06,4,Deadly Dispute,292,1.76
+2022-06-06,5,Gorilla Shaman,284,1.71
+2022-06-06,6,Chromatic Star,280,1.68
+2022-06-06,7,Red Elemental Blast,279,1.68
+2022-06-06,8,Dust to Dust,276,1.66
+2022-06-06,9,Ash Barrens,267,1.61
+2022-06-06,10,Galvanic Blast,267,1.61
+2022-06-13,1,Lightning Bolt,375,2.02
+2022-06-13,2,Great Furnace,360,1.94
+2022-06-13,3,Red Elemental Blast,339,1.82
+2022-06-13,4,Gorilla Shaman,330,1.78
+2022-06-13,5,Galvanic Blast,324,1.74
+2022-06-13,6,Ash Barrens,315,1.69
+2022-06-13,7,Deadly Dispute,315,1.69
+2022-06-13,8,Vault of Whispers,300,1.61
+2022-06-13,9,Ichor Wellspring,299,1.61
+2022-06-13,10,Preordain,291,1.57
+2022-06-20,1,Lightning Bolt,400,2.17
+2022-06-20,2,Great Furnace,318,1.72
+2022-06-20,3,Red Elemental Blast,316,1.71
+2022-06-20,4,Ash Barrens,312,1.69
+2022-06-20,5,Galvanic Blast,310,1.68
+2022-06-20,6,Gorilla Shaman,304,1.65
+2022-06-20,7,Preordain,286,1.55
+2022-06-20,8,Deadly Dispute,283,1.53
+2022-06-20,9,Dust to Dust,281,1.52
+2022-06-20,10,Vault of Whispers,273,1.48
+2022-06-27,1,Lightning Bolt,436,2.37
+2022-06-27,2,Galvanic Blast,342,1.86
+2022-06-27,3,Great Furnace,313,1.70
+2022-06-27,4,Drossforge Bridge,288,1.56
+2022-06-27,5,Vault of Whispers,288,1.56
+2022-06-27,6,Deadly Dispute,283,1.54
+2022-06-27,7,Ash Barrens,282,1.53
+2022-06-27,8,Preordain,280,1.52
+2022-06-27,9,Red Elemental Blast,280,1.52
+2022-06-27,10,Pyroblast,275,1.49
+2022-07-04,1,Lightning Bolt,459,2.51
+2022-07-04,2,Galvanic Blast,334,1.83
+2022-07-04,3,Faithless Looting,299,1.63
+2022-07-04,4,Great Furnace,295,1.61
+2022-07-04,5,Preordain,294,1.61
+2022-07-04,6,Drossforge Bridge,289,1.58
+2022-07-04,7,Ash Barrens,287,1.57
+2022-07-04,8,Vault of Whispers,279,1.52
+2022-07-04,9,Pyroblast,278,1.52
+2022-07-04,10,Counterspell,276,1.51
+2022-07-11,1,Lightning Bolt,443,2.77
+2022-07-11,2,Pyroblast,291,1.82
+2022-07-11,3,Faithless Looting,267,1.67
+2022-07-11,4,Counterspell,266,1.66
+2022-07-11,5,Preordain,260,1.62
+2022-07-11,6,Blue Elemental Blast,258,1.61
+2022-07-11,7,Ash Barrens,254,1.59
+2022-07-11,8,Mutagenic Growth,229,1.43
+2022-07-11,9,Galvanic Blast,226,1.41
+2022-07-11,10,Hydroblast,221,1.38
+2022-07-18,1,Lightning Bolt,457,2.87
+2022-07-18,2,Counterspell,333,2.09
+2022-07-18,3,Blue Elemental Blast,301,1.89
+2022-07-18,4,Pyroblast,288,1.81
+2022-07-18,5,Preordain,284,1.79
+2022-07-18,6,Spellstutter Sprite,280,1.76
+2022-07-18,7,Mutagenic Growth,270,1.70
+2022-07-18,8,Faerie Seer,267,1.68
+2022-07-18,9,Hydroblast,254,1.60
+2022-07-18,10,Faithless Looting,253,1.59
+2022-07-25,1,Lightning Bolt,479,2.65
+2022-07-25,2,Counterspell,362,2.00
+2022-07-25,3,Pyroblast,344,1.90
+2022-07-25,4,Blue Elemental Blast,339,1.88
+2022-07-25,5,Hydroblast,318,1.76
+2022-07-25,6,Spellstutter Sprite,312,1.73
+2022-07-25,7,Faerie Seer,297,1.64
+2022-07-25,8,Preordain,281,1.55
+2022-07-25,9,Mutagenic Growth,273,1.51
+2022-07-25,10,Ash Barrens,268,1.48
+2022-08-01,1,Lightning Bolt,407,2.52
+2022-08-01,2,Pyroblast,329,2.04
+2022-08-01,3,Counterspell,302,1.87
+2022-08-01,4,Hydroblast,295,1.83
+2022-08-01,5,Blue Elemental Blast,284,1.76
+2022-08-01,6,Spellstutter Sprite,264,1.63
+2022-08-01,7,Faerie Seer,251,1.55
+2022-08-01,8,Galvanic Blast,248,1.54
+2022-08-01,9,Mutagenic Growth,245,1.52
+2022-08-01,10,Preordain,227,1.41
+2022-08-15,1,Lightning Bolt,236,2.27
+2022-08-15,2,Galvanic Blast,224,2.15
+2022-08-15,3,Pyroblast,209,2.01
+2022-08-15,4,Great Furnace,186,1.79
+2022-08-15,5,Hydroblast,180,1.73
+2022-08-15,6,Blue Elemental Blast,169,1.62
+2022-08-15,7,Ichor Wellspring,160,1.54
+2022-08-15,8,Vault of Whispers,159,1.53
+2022-08-15,9,Deadly Dispute,158,1.52
+2022-08-15,10,Faithless Looting,153,1.47
+2022-08-22,1,Lightning Bolt,211,2.51
+2022-08-22,2,Galvanic Blast,188,2.24
+2022-08-22,3,Ichor Wellspring,155,1.84
+2022-08-22,4,Gorilla Shaman,153,1.82
+2022-08-22,5,Red Elemental Blast,151,1.80
+2022-08-22,6,Pyroblast,144,1.71
+2022-08-22,7,Great Furnace,143,1.70
+2022-08-22,8,Dust to Dust,138,1.64
+2022-08-22,9,Faithless Looting,134,1.59
+2022-08-22,10,Deadly Dispute,128,1.52
+2022-08-29,1,Galvanic Blast,246,2.34
+2022-08-29,2,Lightning Bolt,233,2.22
+2022-08-29,3,Blue Elemental Blast,211,2.01
+2022-08-29,4,Gorilla Shaman,192,1.83
+2022-08-29,5,Great Furnace,190,1.81
+2022-08-29,6,Ichor Wellspring,186,1.77
+2022-08-29,7,Red Elemental Blast,174,1.66
+2022-08-29,8,Deadly Dispute,167,1.59
+2022-08-29,9,Vault of Whispers,157,1.49
+2022-08-29,10,Pyroblast,153,1.46
+2022-09-05,1,Galvanic Blast,318,2.18
+2022-09-05,2,Blue Elemental Blast,311,2.13
+2022-09-05,3,Lightning Bolt,292,2.00
+2022-09-05,4,Great Furnace,253,1.73
+2022-09-05,5,Gorilla Shaman,240,1.64
+2022-09-05,6,Red Elemental Blast,225,1.54
+2022-09-05,7,Ichor Wellspring,214,1.46
+2022-09-05,8,Chromatic Star,205,1.40
+2022-09-05,9,Deadly Dispute,201,1.38
+2022-09-05,10,Counterspell,197,1.35
+2022-09-12,1,Galvanic Blast,372,2.26
+2022-09-12,2,Lightning Bolt,364,2.21
+2022-09-12,3,Blue Elemental Blast,318,1.93
+2022-09-12,4,Great Furnace,304,1.85
+2022-09-12,5,Chromatic Star,261,1.59
+2022-09-12,6,Gorilla Shaman,253,1.54
+2022-09-12,7,Counterspell,243,1.48
+2022-09-12,8,Monastery Swiftspear,236,1.43
+2022-09-12,9,Pyroblast,234,1.42
+2022-09-12,10,Red Elemental Blast,225,1.37
+2022-09-19,1,Galvanic Blast,391,2.38
+2022-09-19,2,Lightning Bolt,347,2.11
+2022-09-19,3,Great Furnace,342,2.08
+2022-09-19,4,Blue Elemental Blast,333,2.02
+2022-09-19,5,Chromatic Star,299,1.82
+2022-09-19,6,Counterspell,257,1.56
+2022-09-19,7,Gorilla Shaman,250,1.52
+2022-09-19,8,Chainer's Edict,240,1.46
+2022-09-19,9,Monastery Swiftspear,236,1.43
+2022-09-19,10,Pyroblast,229,1.39
+2022-09-26,1,Galvanic Blast,374,2.28
+2022-09-26,2,Great Furnace,326,1.99
+2022-09-26,3,Blue Elemental Blast,323,1.97
+2022-09-26,4,Lightning Bolt,315,1.92
+2022-09-26,5,Counterspell,308,1.88
+2022-09-26,6,Chromatic Star,300,1.83
+2022-09-26,7,Hydroblast,245,1.49
+2022-09-26,8,Chainer's Edict,243,1.48
+2022-09-26,9,Brainstorm,236,1.44
+2022-09-26,10,Gorilla Shaman,236,1.44
+2022-10-03,1,Galvanic Blast,381,2.31
+2022-10-03,2,Counterspell,367,2.22
+2022-10-03,3,Great Furnace,323,1.96
+2022-10-03,4,Blue Elemental Blast,319,1.93
+2022-10-03,5,Lightning Bolt,310,1.88
+2022-10-03,6,Chromatic Star,300,1.82
+2022-10-03,7,Brainstorm,296,1.79
+2022-10-03,8,Chainer's Edict,266,1.61
+2022-10-03,9,Gorilla Shaman,245,1.48
+2022-10-03,10,Hydroblast,238,1.44
+2022-10-10,1,Counterspell,438,2.64
+2022-10-10,2,Brainstorm,384,2.31
+2022-10-10,3,Blue Elemental Blast,345,2.08
+2022-10-10,4,Galvanic Blast,344,2.07
+2022-10-10,5,Hydroblast,298,1.80
+2022-10-10,6,Chainer's Edict,295,1.78
+2022-10-10,7,Great Furnace,273,1.64
+2022-10-10,8,Red Elemental Blast,273,1.64
+2022-10-10,9,Chromatic Star,258,1.55
+2022-10-10,10,Gurmag Angler,238,1.43
+2023-11-27,1,Counterspell,99,2.43
+2023-11-27,2,Lórien Revealed,94,2.31
+2023-11-27,3,Blue Elemental Blast,88,2.16
+2023-11-27,4,Brainstorm,88,2.16
+2023-11-27,5,Hydroblast,86,2.11
+2023-11-27,6,Lightning Bolt,77,1.89
+2023-11-27,7,Great Furnace,76,1.86
+2023-11-27,8,Experimental Synthesizer,68,1.67
+2023-11-27,9,Galvanic Blast,68,1.67
+2023-11-27,10,Pyroblast,68,1.67
+2023-12-04,1,Hydroblast,182,2.21
+2023-12-04,2,Lórien Revealed,180,2.19
+2023-12-04,3,Counterspell,175,2.13
+2023-12-04,4,Blue Elemental Blast,169,2.05
+2023-12-04,5,Brainstorm,162,1.97
+2023-12-04,6,Cast Down,125,1.52
+2023-12-04,7,Pyroblast,119,1.45
+2023-12-04,8,Tolarian Terror,115,1.40
+2023-12-04,9,Great Furnace,114,1.38
+2023-12-04,10,Lightning Bolt,108,1.31
+2023-12-11,1,Lórien Revealed,286,2.32
+2023-12-11,2,Hydroblast,282,2.28
+2023-12-11,3,Counterspell,275,2.23
+2023-12-11,4,Brainstorm,253,2.05
+2023-12-11,5,Blue Elemental Blast,213,1.73
+2023-12-11,6,Cast Down,187,1.51
+2023-12-11,7,Tolarian Terror,175,1.42
+2023-12-11,8,Great Furnace,166,1.34
+2023-12-11,9,Pyroblast,164,1.33
+2023-12-11,10,Myr Enforcer,159,1.29
+2023-12-18,1,Lórien Revealed,349,2.42
+2023-12-18,2,Counterspell,339,2.35
+2023-12-18,3,Hydroblast,339,2.35
+2023-12-18,4,Brainstorm,311,2.16
+2023-12-18,5,Blue Elemental Blast,261,1.81
+2023-12-18,6,Tolarian Terror,211,1.46
+2023-12-18,7,Cast Down,206,1.43
+2023-12-18,8,Great Furnace,191,1.33
+2023-12-18,9,Myr Enforcer,191,1.33
+2023-12-18,10,Relic of Progenitus,190,1.32
+2023-12-25,1,Lórien Revealed,296,2.39
+2023-12-25,2,Hydroblast,293,2.36
+2023-12-25,3,Counterspell,284,2.29
+2023-12-25,4,Brainstorm,257,2.07
+2023-12-25,5,Blue Elemental Blast,212,1.71
+2023-12-25,6,Relic of Progenitus,195,1.57
+2023-12-25,7,Myr Enforcer,183,1.48
+2023-12-25,8,Tolarian Terror,171,1.38
+2023-12-25,9,Thraben Inspector,169,1.36
+2023-12-25,10,Cast Down,166,1.34
+2024-01-01,1,Counterspell,320,2.59
+2024-01-01,2,Lórien Revealed,308,2.49
+2024-01-01,3,Hydroblast,286,2.31
+2024-01-01,4,Brainstorm,282,2.28
+2024-01-01,5,Blue Elemental Blast,210,1.70
+2024-01-01,6,Relic of Progenitus,181,1.46
+2024-01-01,7,Tolarian Terror,172,1.39
+2024-01-01,8,Myr Enforcer,171,1.38
+2024-01-01,9,Great Furnace,163,1.32
+2024-01-01,10,Dust to Dust,154,1.24
+2024-01-08,1,Counterspell,296,2.39
+2024-01-08,2,Lórien Revealed,279,2.25
+2024-01-08,3,Brainstorm,257,2.07
+2024-01-08,4,Hydroblast,255,2.06
+2024-01-08,5,Blue Elemental Blast,228,1.84
+2024-01-08,6,Relic of Progenitus,195,1.57
+2024-01-08,7,Great Furnace,169,1.36
+2024-01-08,8,Myr Enforcer,168,1.36
+2024-01-08,9,Red Elemental Blast,163,1.31
+2024-01-08,10,Experimental Synthesizer,156,1.26
+2024-01-15,1,Counterspell,354,2.45
+2024-01-15,2,Lórien Revealed,340,2.35
+2024-01-15,3,Brainstorm,310,2.14
+2024-01-15,4,Hydroblast,303,2.10
+2024-01-15,5,Blue Elemental Blast,236,1.63
+2024-01-15,6,Relic of Progenitus,226,1.56
+2024-01-15,7,Red Elemental Blast,212,1.47
+2024-01-15,8,Great Furnace,198,1.37
+2024-01-15,9,Cast Down,188,1.30
+2024-01-15,10,Preordain,188,1.30
+2024-01-22,1,Lórien Revealed,389,2.35
+2024-01-22,2,Counterspell,385,2.33
+2024-01-22,3,Brainstorm,348,2.10
+2024-01-22,4,Hydroblast,343,2.07
+2024-01-22,5,Relic of Progenitus,259,1.56
+2024-01-22,6,Blue Elemental Blast,256,1.55
+2024-01-22,7,Great Furnace,234,1.41
+2024-01-22,8,Preordain,223,1.35
+2024-01-22,9,Experimental Synthesizer,219,1.32
+2024-01-22,10,Red Elemental Blast,218,1.32
+2024-01-29,1,Lórien Revealed,399,2.14
+2024-01-29,2,Counterspell,363,1.94
+2024-01-29,3,Hydroblast,350,1.88
+2024-01-29,4,Great Furnace,336,1.80
+2024-01-29,5,Relic of Progenitus,327,1.75
+2024-01-29,6,Brainstorm,321,1.72
+2024-01-29,7,Experimental Synthesizer,299,1.60
+2024-01-29,8,Lightning Bolt,289,1.55
+2024-01-29,9,Galvanic Blast,285,1.53
+2024-01-29,10,Pyroblast,271,1.45
+2024-02-05,1,Lórien Revealed,370,2.23
+2024-02-05,2,Counterspell,332,2.00
+2024-02-05,3,Hydroblast,324,1.95
+2024-02-05,4,Great Furnace,315,1.90
+2024-02-05,5,Relic of Progenitus,308,1.85
+2024-02-05,6,Lightning Bolt,291,1.75
+2024-02-05,7,Brainstorm,289,1.74
+2024-02-05,8,Experimental Synthesizer,283,1.70
+2024-02-05,9,Galvanic Blast,278,1.67
+2024-02-05,10,Pyroblast,256,1.54
+2024-02-12,1,Great Furnace,430,2.29
+2024-02-12,2,Lightning Bolt,385,2.05
+2024-02-12,3,Galvanic Blast,365,1.94
+2024-02-12,4,Relic of Progenitus,356,1.90
+2024-02-12,5,Lórien Revealed,354,1.88
+2024-02-12,6,Experimental Synthesizer,351,1.87
+2024-02-12,7,Pyroblast,344,1.83
+2024-02-12,8,Hydroblast,311,1.66
+2024-02-12,9,Counterspell,306,1.63
+2024-02-12,10,Brainstorm,261,1.39
+2024-02-19,1,Great Furnace,469,2.26
+2024-02-19,2,Lightning Bolt,428,2.06
+2024-02-19,3,Lórien Revealed,409,1.97
+2024-02-19,4,Pyroblast,393,1.90
+2024-02-19,5,Experimental Synthesizer,382,1.84
+2024-02-19,6,Galvanic Blast,382,1.84
+2024-02-19,7,Relic of Progenitus,380,1.83
+2024-02-19,8,Counterspell,379,1.83
+2024-02-19,9,Hydroblast,351,1.69
+2024-02-19,10,Brainstorm,321,1.55
+2024-02-26,1,Counterspell,426,2.05
+2024-02-26,2,Lórien Revealed,423,2.04
+2024-02-26,3,Hydroblast,422,2.03
+2024-02-26,4,Relic of Progenitus,411,1.98
+2024-02-26,5,Lightning Bolt,372,1.79
+2024-02-26,6,Brainstorm,367,1.77
+2024-02-26,7,Great Furnace,358,1.72
+2024-02-26,8,Pyroblast,346,1.66
+2024-02-26,9,Galvanic Blast,295,1.42
+2024-02-26,10,Experimental Synthesizer,294,1.41
+2024-03-04,1,Hydroblast,493,2.15
+2024-03-04,2,Counterspell,479,2.09
+2024-03-04,3,Lórien Revealed,461,2.01
+2024-03-04,4,Relic of Progenitus,436,1.90
+2024-03-04,5,Brainstorm,410,1.79
+2024-03-04,6,Pyroblast,385,1.68
+2024-03-04,7,Lightning Bolt,376,1.64
+2024-03-04,8,Dust to Dust,359,1.56
+2024-03-04,9,Great Furnace,336,1.46
+2024-03-04,10,Thraben Inspector,326,1.42
+2024-03-11,1,Counterspell,507,2.22
+2024-03-11,2,Hydroblast,505,2.21
+2024-03-11,3,Lórien Revealed,471,2.06
+2024-03-11,4,Relic of Progenitus,462,2.02
+2024-03-11,5,Brainstorm,429,1.88
+2024-03-11,6,Dust to Dust,382,1.67
+2024-03-11,7,Blue Elemental Blast,329,1.44
+2024-03-11,8,Thraben Inspector,323,1.41
+2024-03-11,9,Pyroblast,309,1.35
+2024-03-11,10,Cast Down,300,1.31
+2024-03-18,1,Counterspell,506,2.21
+2024-03-18,2,Hydroblast,499,2.18
+2024-03-18,3,Relic of Progenitus,498,2.18
+2024-03-18,4,Lórien Revealed,456,1.99
+2024-03-18,5,Brainstorm,423,1.85
+2024-03-18,6,Dust to Dust,385,1.68
+2024-03-18,7,Blue Elemental Blast,341,1.49
+2024-03-18,8,Thraben Inspector,323,1.41
+2024-03-18,9,Cast Down,321,1.40
+2024-03-18,10,Moon-Circuit Hacker,310,1.35
+2024-03-25,1,Counterspell,513,2.26
+2024-03-25,2,Lórien Revealed,482,2.12
+2024-03-25,3,Relic of Progenitus,467,2.06
+2024-03-25,4,Hydroblast,458,2.02
+2024-03-25,5,Brainstorm,427,1.88
+2024-03-25,6,Lightning Bolt,327,1.44
+2024-03-25,7,Augur of Bolas,326,1.44
+2024-03-25,8,Cast Down,322,1.42
+2024-03-25,9,Dust to Dust,310,1.37
+2024-03-25,10,Blue Elemental Blast,305,1.34
+2024-04-01,1,Counterspell,580,2.17
+2024-04-01,2,Lórien Revealed,566,2.12
+2024-04-01,3,Relic of Progenitus,560,2.10
+2024-04-01,4,Brainstorm,481,1.80
+2024-04-01,5,Hydroblast,454,1.70
+2024-04-01,6,Lightning Bolt,444,1.66
+2024-04-01,7,Great Furnace,394,1.48
+2024-04-01,8,Galvanic Blast,382,1.43
+2024-04-01,9,Cast Down,380,1.42
+2024-04-01,10,Augur of Bolas,377,1.41
+2024-04-08,1,Relic of Progenitus,610,2.13
+2024-04-08,2,Counterspell,601,2.10
+2024-04-08,3,Lórien Revealed,601,2.10
+2024-04-08,4,Lightning Bolt,528,1.84
+2024-04-08,5,Brainstorm,504,1.76
+2024-04-08,6,Great Furnace,491,1.71
+2024-04-08,7,Hydroblast,467,1.63
+2024-04-08,8,Galvanic Blast,463,1.61
+2024-04-08,9,Snuff Out,414,1.44
+2024-04-08,10,Augur of Bolas,405,1.41
+2024-04-15,1,Relic of Progenitus,520,2.11
+2024-04-15,2,Lórien Revealed,519,2.11
+2024-04-15,3,Counterspell,501,2.04
+2024-04-15,4,Lightning Bolt,479,1.95
+2024-04-15,5,Great Furnace,444,1.80
+2024-04-15,6,Brainstorm,419,1.70
+2024-04-15,7,Galvanic Blast,416,1.69
+2024-04-15,8,Hydroblast,379,1.54
+2024-04-15,9,Experimental Synthesizer,363,1.47
+2024-04-15,10,Pyroblast,355,1.44
+2024-04-22,1,Relic of Progenitus,518,2.30
+2024-04-22,2,Lightning Bolt,493,2.19
+2024-04-22,3,Great Furnace,458,2.03
+2024-04-22,4,Lórien Revealed,442,1.96
+2024-04-22,5,Galvanic Blast,422,1.87
+2024-04-22,6,Counterspell,413,1.83
+2024-04-22,7,Experimental Synthesizer,376,1.67
+2024-04-22,8,Brainstorm,344,1.53
+2024-04-22,9,Pyroblast,342,1.52
+2024-04-22,10,Red Elemental Blast,336,1.49
+2024-04-29,1,Relic of Progenitus,483,2.37
+2024-04-29,2,Lightning Bolt,477,2.34
+2024-04-29,3,Great Furnace,444,2.18
+2024-04-29,4,Galvanic Blast,403,1.97
+2024-04-29,5,Experimental Synthesizer,392,1.92
+2024-04-29,6,Lórien Revealed,379,1.86
+2024-04-29,7,Counterspell,348,1.71
+2024-04-29,8,Red Elemental Blast,330,1.62
+2024-04-29,9,Pyroblast,315,1.54
+2024-04-29,10,Brainstorm,305,1.49
+2024-05-06,1,Relic of Progenitus,445,2.42
+2024-05-06,2,Lightning Bolt,428,2.33
+2024-05-06,3,Great Furnace,412,2.24
+2024-05-06,4,Galvanic Blast,377,2.05
+2024-05-06,5,Experimental Synthesizer,356,1.94
+2024-05-06,6,Lórien Revealed,351,1.91
+2024-05-06,7,Counterspell,317,1.73
+2024-05-06,8,Pyroblast,291,1.58
+2024-05-06,9,Gorilla Shaman,276,1.50
+2024-05-06,10,Red Elemental Blast,274,1.49
+2024-05-13,1,Relic of Progenitus,530,2.36
+2024-05-13,2,Lightning Bolt,461,2.06
+2024-05-13,3,Great Furnace,454,2.02
+2024-05-13,4,Lórien Revealed,435,1.94
+2024-05-13,5,Galvanic Blast,423,1.89
+2024-05-13,6,Counterspell,394,1.76
+2024-05-13,7,Experimental Synthesizer,376,1.68
+2024-05-13,8,Pyroblast,356,1.59
+2024-05-13,9,Hydroblast,342,1.52
+2024-05-13,10,Brainstorm,326,1.45
+2024-05-20,1,Relic of Progenitus,531,2.15
+2024-05-20,2,Great Furnace,492,1.99
+2024-05-20,3,Galvanic Blast,477,1.93
+2024-05-20,4,Lórien Revealed,469,1.90
+2024-05-20,5,Counterspell,467,1.89
+2024-05-20,6,Lightning Bolt,438,1.77
+2024-05-20,7,Pyroblast,399,1.61
+2024-05-20,8,Red Elemental Blast,378,1.53
+2024-05-20,9,Hydroblast,377,1.53
+2024-05-20,10,Brainstorm,375,1.52
+2024-05-27,1,Relic of Progenitus,434,2.10
+2024-05-27,2,Counterspell,431,2.09
+2024-05-27,3,Lórien Revealed,430,2.08
+2024-05-27,4,Great Furnace,383,1.85
+2024-05-27,5,Galvanic Blast,373,1.81
+2024-05-27,6,Pyroblast,357,1.73
+2024-05-27,7,Brainstorm,341,1.65
+2024-05-27,8,Lightning Bolt,331,1.60
+2024-05-27,9,Deadly Dispute,329,1.59
+2024-05-27,10,Hydroblast,326,1.58
+2024-06-10,1,Counterspell,216,2.08
+2024-06-10,2,Great Furnace,202,1.94
+2024-06-10,3,Galvanic Blast,198,1.90
+2024-06-10,4,Lórien Revealed,198,1.90
+2024-06-10,5,Gorilla Shaman,188,1.81
+2024-06-10,6,Pyroblast,182,1.75
+2024-06-10,7,Relic of Progenitus,178,1.71
+2024-06-10,8,Brainstorm,173,1.66
+2024-06-10,9,Blue Elemental Blast,169,1.63
+2024-06-10,10,Deadly Dispute,167,1.61
+2024-06-17,1,Gorilla Shaman,183,2.24
+2024-06-17,2,Great Furnace,141,1.73
+2024-06-17,3,Galvanic Blast,135,1.65
+2024-06-17,4,Lightning Bolt,124,1.52
+2024-06-17,5,Relic of Progenitus,119,1.46
+2024-06-17,6,Utopia Sprawl,116,1.42
+2024-06-17,7,Lórien Revealed,113,1.38
+2024-06-17,8,Malevolent Rumble,110,1.35
+2024-06-17,9,Pyroblast,110,1.35
+2024-06-17,10,Counterspell,108,1.32
+2024-06-24,1,Gorilla Shaman,278,2.72
+2024-06-24,2,Galvanic Blast,214,2.09
+2024-06-24,3,Great Furnace,191,1.87
+2024-06-24,4,Deadly Dispute,172,1.68
+2024-06-24,5,Drossforge Bridge,165,1.61
+2024-06-24,6,Malevolent Rumble,164,1.60
+2024-06-24,7,Lightning Bolt,159,1.56
+2024-06-24,8,Vault of Whispers,148,1.45
+2024-06-24,9,Utopia Sprawl,140,1.37
+2024-06-24,10,Voldaren Epicure,130,1.27
+2024-07-01,1,Gorilla Shaman,418,2.55
+2024-07-01,2,Deadly Dispute,333,2.03
+2024-07-01,3,Galvanic Blast,330,2.01
+2024-07-01,4,Great Furnace,294,1.79
+2024-07-01,5,Drossforge Bridge,280,1.71
+2024-07-01,6,Malevolent Rumble,265,1.61
+2024-07-01,7,Ichor Wellspring,254,1.55
+2024-07-01,8,Lightning Bolt,243,1.48
+2024-07-01,9,Vault of Whispers,241,1.47
+2024-07-01,10,Writhing Chrysalis,203,1.24
+2024-07-08,1,Gorilla Shaman,492,2.66
+2024-07-08,2,Galvanic Blast,423,2.29
+2024-07-08,3,Deadly Dispute,384,2.08
+2024-07-08,4,Great Furnace,361,1.95
+2024-07-08,5,Lightning Bolt,309,1.67
+2024-07-08,6,Drossforge Bridge,308,1.67
+2024-07-08,7,Ichor Wellspring,307,1.66
+2024-07-08,8,Malevolent Rumble,280,1.52
+2024-07-08,9,Vault of Whispers,248,1.34
+2024-07-08,10,Voldaren Epicure,244,1.32
+2024-07-15,1,Gorilla Shaman,510,2.48
+2024-07-15,2,Deadly Dispute,483,2.35
+2024-07-15,3,Galvanic Blast,447,2.17
+2024-07-15,4,Ichor Wellspring,402,1.96
+2024-07-15,5,Great Furnace,374,1.82
+2024-07-15,6,Drossforge Bridge,324,1.58
+2024-07-15,7,Lightning Bolt,294,1.43
+2024-07-15,8,Hydroblast,269,1.31
+2024-07-15,9,Vault of Whispers,267,1.30
+2024-07-15,10,Malevolent Rumble,251,1.22
+2024-07-22,1,Gorilla Shaman,443,2.40
+2024-07-22,2,Deadly Dispute,441,2.39
+2024-07-22,3,Galvanic Blast,387,2.10
+2024-07-22,4,Ichor Wellspring,376,2.04
+2024-07-22,5,Great Furnace,322,1.74
+2024-07-22,6,Drossforge Bridge,274,1.48
+2024-07-22,7,Hydroblast,259,1.40
+2024-07-22,8,Lightning Bolt,240,1.30
+2024-07-22,9,Malevolent Rumble,240,1.30
+2024-07-22,10,Vault of Whispers,232,1.26
+2024-07-29,1,Gorilla Shaman,452,2.47
+2024-07-29,2,Deadly Dispute,424,2.32
+2024-07-29,3,Ichor Wellspring,368,2.01
+2024-07-29,4,Galvanic Blast,337,1.84
+2024-07-29,5,Malevolent Rumble,294,1.61
+2024-07-29,6,Weather the Storm,276,1.51
+2024-07-29,7,Drossforge Bridge,262,1.43
+2024-07-29,8,Great Furnace,261,1.43
+2024-07-29,9,Hydroblast,258,1.41
+2024-07-29,10,Writhing Chrysalis,236,1.29
+2024-08-05,1,Deadly Dispute,492,2.42
+2024-08-05,2,Gorilla Shaman,450,2.22
+2024-08-05,3,Ichor Wellspring,423,2.08
+2024-08-05,4,Malevolent Rumble,397,1.96
+2024-08-05,5,Weather the Storm,350,1.72
+2024-08-05,6,Writhing Chrysalis,308,1.52
+2024-08-05,7,Counterspell,291,1.43
+2024-08-05,8,Galvanic Blast,289,1.42
+2024-08-05,9,Lórien Revealed,289,1.42
+2024-08-05,10,Drossforge Bridge,286,1.41
+2024-08-12,1,Deadly Dispute,468,2.32
+2024-08-12,2,Malevolent Rumble,468,2.32
+2024-08-12,3,Gorilla Shaman,448,2.22
+2024-08-12,4,Ichor Wellspring,410,2.03
+2024-08-12,5,Weather the Storm,354,1.75
+2024-08-12,6,Writhing Chrysalis,340,1.68
+2024-08-12,7,Snuff Out,316,1.56
+2024-08-12,8,Counterspell,314,1.55
+2024-08-12,9,Lórien Revealed,310,1.53
+2024-08-12,10,Galvanic Blast,303,1.50
+2024-08-19,1,Malevolent Rumble,545,2.26
+2024-08-19,2,Deadly Dispute,532,2.20
+2024-08-19,3,Gorilla Shaman,484,2.00
+2024-08-19,4,Ichor Wellspring,469,1.94
+2024-08-19,5,Counterspell,422,1.75
+2024-08-19,6,Snuff Out,421,1.74
+2024-08-19,7,Lórien Revealed,418,1.73
+2024-08-19,8,Writhing Chrysalis,400,1.66
+2024-08-19,9,Brainstorm,393,1.63
+2024-08-19,10,Weather the Storm,393,1.63
+2024-08-26,1,Deadly Dispute,484,2.19
+2024-08-26,2,Malevolent Rumble,446,2.01
+2024-08-26,3,Ichor Wellspring,426,1.92
+2024-08-26,4,Snuff Out,422,1.91
+2024-08-26,5,Counterspell,420,1.90
+2024-08-26,6,Lórien Revealed,416,1.88
+2024-08-26,7,Gorilla Shaman,403,1.82
+2024-08-26,8,Brainstorm,392,1.77
+2024-08-26,9,Weather the Storm,328,1.48
+2024-08-26,10,Galvanic Blast,324,1.46
+2024-09-16,1,Deadly Dispute,232,2.29
+2024-09-16,2,Snuff Out,197,1.94
+2024-09-16,3,Counterspell,192,1.89
+2024-09-16,4,Ichor Wellspring,188,1.86
+2024-09-16,5,Lórien Revealed,179,1.77
+2024-09-16,6,Brainstorm,172,1.70
+2024-09-16,7,Writhing Chrysalis,168,1.66
+2024-09-16,8,Gorilla Shaman,164,1.62
+2024-09-16,9,Blue Elemental Blast,160,1.58
+2024-09-16,10,Malevolent Rumble,155,1.53
+2024-09-23,1,Deadly Dispute,220,1.81
+2024-09-23,2,Gorilla Shaman,205,1.69
+2024-09-23,3,Galvanic Blast,196,1.61
+2024-09-23,4,Great Furnace,195,1.60
+2024-09-23,5,Malevolent Rumble,188,1.55
+2024-09-23,6,Lórien Revealed,185,1.52
+2024-09-23,7,Writhing Chrysalis,184,1.51
+2024-09-23,8,Ichor Wellspring,181,1.49
+2024-09-23,9,Counterspell,180,1.48
+2024-09-23,10,Pyroblast,176,1.45
+2024-09-30,1,Deadly Dispute,320,1.75
+2024-09-30,2,Galvanic Blast,317,1.74
+2024-09-30,3,Great Furnace,298,1.63
+2024-09-30,4,Ichor Wellspring,274,1.50
+2024-09-30,5,Gorilla Shaman,273,1.50
+2024-09-30,6,Drossforge Bridge,270,1.48
+2024-09-30,7,Counterspell,268,1.47
+2024-09-30,8,Lórien Revealed,263,1.44
+2024-09-30,9,Malevolent Rumble,260,1.42
+2024-09-30,10,Writhing Chrysalis,260,1.42
+2024-10-07,1,Galvanic Blast,466,1.91
+2024-10-07,2,Deadly Dispute,443,1.82
+2024-10-07,3,Great Furnace,424,1.74
+2024-10-07,4,Ichor Wellspring,387,1.59
+2024-10-07,5,Drossforge Bridge,374,1.53
+2024-10-07,6,Gorilla Shaman,353,1.45
+2024-10-07,7,Counterspell,352,1.44
+2024-10-07,8,Hydroblast,350,1.44
+2024-10-07,9,Lórien Revealed,349,1.43
+2024-10-07,10,Writhing Chrysalis,343,1.41
+2024-10-14,1,Galvanic Blast,474,2.13
+2024-10-14,2,Great Furnace,417,1.87
+2024-10-14,3,Deadly Dispute,365,1.64
+2024-10-14,4,Lightning Bolt,364,1.63
+2024-10-14,5,Hydroblast,347,1.56
+2024-10-14,6,Lórien Revealed,342,1.53
+2024-10-14,7,Voldaren Epicure,336,1.51
+2024-10-14,8,Pyroblast,329,1.48
+2024-10-14,9,Counterspell,328,1.47
+2024-10-14,10,Brainstorm,324,1.45
+2024-10-21,1,Galvanic Blast,460,2.06
+2024-10-21,2,Hydroblast,399,1.79
+2024-10-21,3,Deadly Dispute,396,1.78
+2024-10-21,4,Great Furnace,394,1.77
+2024-10-21,5,Counterspell,352,1.58
+2024-10-21,6,Lightning Bolt,352,1.58
+2024-10-21,7,Lórien Revealed,340,1.52
+2024-10-21,8,Brainstorm,337,1.51
+2024-10-21,9,Ichor Wellspring,333,1.49
+2024-10-21,10,Pyroblast,318,1.43
+2024-10-28,1,Deadly Dispute,456,2.04
+2024-10-28,2,Galvanic Blast,455,2.03
+2024-10-28,3,Hydroblast,382,1.71
+2024-10-28,4,Ichor Wellspring,377,1.69
+2024-10-28,5,Great Furnace,369,1.65
+2024-10-28,6,Counterspell,364,1.63
+2024-10-28,7,Lightning Bolt,364,1.63
+2024-10-28,8,Lórien Revealed,349,1.56
+2024-10-28,9,Pyroblast,349,1.56
+2024-10-28,10,Brainstorm,342,1.53
+2024-11-04,1,Galvanic Blast,457,2.04
+2024-11-04,2,Deadly Dispute,456,2.03
+2024-11-04,3,Counterspell,388,1.73
+2024-11-04,4,Ichor Wellspring,380,1.70
+2024-11-04,5,Pyroblast,377,1.68
+2024-11-04,6,Lightning Bolt,374,1.67
+2024-11-04,7,Lórien Revealed,365,1.63
+2024-11-04,8,Great Furnace,363,1.62
+2024-11-04,9,Brainstorm,351,1.57
+2024-11-04,10,Hydroblast,349,1.56
+2024-11-11,1,Deadly Dispute,442,2.16
+2024-11-11,2,Galvanic Blast,442,2.16
+2024-11-11,3,Ichor Wellspring,382,1.87
+2024-11-11,4,Counterspell,340,1.66
+2024-11-11,5,Great Furnace,339,1.66
+2024-11-11,6,Lightning Bolt,330,1.61
+2024-11-11,7,Pyroblast,321,1.57
+2024-11-11,8,Lórien Revealed,313,1.53
+2024-11-11,9,Hydroblast,305,1.49
+2024-11-11,10,Brainstorm,301,1.47
+2024-11-18,1,Galvanic Blast,433,2.34
+2024-11-18,2,Deadly Dispute,423,2.29
+2024-11-18,3,Ichor Wellspring,383,2.07
+2024-11-18,4,Great Furnace,318,1.72
+2024-11-18,5,Lightning Bolt,303,1.64
+2024-11-18,6,Drossforge Bridge,300,1.62
+2024-11-18,7,Pyroblast,299,1.62
+2024-11-18,8,Counterspell,292,1.58
+2024-11-18,9,Blue Elemental Blast,290,1.57
+2024-11-18,10,Lórien Revealed,273,1.48
+2024-11-25,1,Galvanic Blast,417,2.53
+2024-11-25,2,Deadly Dispute,379,2.30
+2024-11-25,3,Ichor Wellspring,355,2.15
+2024-11-25,4,Great Furnace,302,1.83
+2024-11-25,5,Blue Elemental Blast,293,1.77
+2024-11-25,6,Drossforge Bridge,278,1.68
+2024-11-25,7,Lightning Bolt,269,1.63
+2024-11-25,8,Counterspell,268,1.62
+2024-11-25,9,Snuff Out,262,1.59
+2024-11-25,10,Pyroblast,257,1.56
+2024-12-02,1,Galvanic Blast,396,2.40
+2024-12-02,2,Deadly Dispute,380,2.31
+2024-12-02,3,Ichor Wellspring,350,2.12
+2024-12-02,4,Blue Elemental Blast,307,1.86
+2024-12-02,5,Great Furnace,283,1.72
+2024-12-02,6,Drossforge Bridge,271,1.64
+2024-12-02,7,Counterspell,260,1.58
+2024-12-02,8,Pyroblast,254,1.54
+2024-12-02,9,Hydroblast,246,1.49
+2024-12-02,10,Lightning Bolt,241,1.46
+2024-12-09,1,Galvanic Blast,489,2.38
+2024-12-09,2,Deadly Dispute,463,2.25
+2024-12-09,3,Ichor Wellspring,429,2.08
+2024-12-09,4,Great Furnace,369,1.79
+2024-12-09,5,Blue Elemental Blast,365,1.77
+2024-12-09,6,Counterspell,330,1.60
+2024-12-09,7,Snuff Out,326,1.58
+2024-12-09,8,Lightning Bolt,319,1.55
+2024-12-09,9,Pyroblast,315,1.53
+2024-12-09,10,Drossforge Bridge,314,1.53
+2024-12-16,1,Deadly Dispute,527,2.33
+2024-12-16,2,Galvanic Blast,500,2.21
+2024-12-16,3,Ichor Wellspring,490,2.17
+2024-12-16,4,Great Furnace,385,1.70
+2024-12-16,5,Blue Elemental Blast,381,1.68
+2024-12-16,6,Counterspell,376,1.66
+2024-12-16,7,Snuff Out,375,1.66
+2024-12-16,8,Pyroblast,364,1.61
+2024-12-16,9,Hydroblast,344,1.52
+2024-12-16,10,Lightning Bolt,339,1.50
+2024-12-23,1,Deadly Dispute,515,2.28
+2024-12-23,2,Galvanic Blast,498,2.21
+2024-12-23,3,Ichor Wellspring,480,2.13
+2024-12-23,4,Great Furnace,398,1.77
+2024-12-23,5,Snuff Out,365,1.62
+2024-12-23,6,Counterspell,356,1.58
+2024-12-23,7,Pyroblast,354,1.57
+2024-12-23,8,Lightning Bolt,351,1.56
+2024-12-23,9,Hydroblast,336,1.49
+2024-12-23,10,Blue Elemental Blast,329,1.46
+2024-12-30,1,Deadly Dispute,551,2.44
+2024-12-30,2,Galvanic Blast,532,2.35
+2024-12-30,3,Ichor Wellspring,521,2.30
+2024-12-30,4,Great Furnace,414,1.83
+2024-12-30,5,Snuff Out,386,1.71
+2024-12-30,6,Counterspell,358,1.58
+2024-12-30,7,Hydroblast,357,1.58
+2024-12-30,8,Lightning Bolt,352,1.56
+2024-12-30,9,Gorilla Shaman,345,1.53
+2024-12-30,10,Pyroblast,345,1.53
+2025-01-06,1,Deadly Dispute,516,2.52
+2025-01-06,2,Ichor Wellspring,484,2.36
+2025-01-06,3,Galvanic Blast,460,2.24
+2025-01-06,4,Great Furnace,356,1.74
+2025-01-06,5,Snuff Out,356,1.74
+2025-01-06,6,Hydroblast,333,1.63
+2025-01-06,7,Counterspell,332,1.62
+2025-01-06,8,Pyroblast,331,1.62
+2025-01-06,9,Lightning Bolt,304,1.48
+2025-01-06,10,Gorilla Shaman,302,1.47
+2025-01-13,1,Deadly Dispute,480,2.35
+2025-01-13,2,Galvanic Blast,478,2.34
+2025-01-13,3,Ichor Wellspring,455,2.23
+2025-01-13,4,Great Furnace,373,1.83
+2025-01-13,5,Snuff Out,354,1.73
+2025-01-13,6,Hydroblast,346,1.69
+2025-01-13,7,Counterspell,342,1.67
+2025-01-13,8,Lightning Bolt,311,1.52
+2025-01-13,9,Gorilla Shaman,308,1.51
+2025-01-13,10,Pyroblast,299,1.46
+2025-01-20,1,Deadly Dispute,508,2.27
+2025-01-20,2,Ichor Wellspring,484,2.16
+2025-01-20,3,Galvanic Blast,482,2.15
+2025-01-20,4,Snuff Out,411,1.84
+2025-01-20,5,Great Furnace,380,1.70
+2025-01-20,6,Counterspell,378,1.69
+2025-01-20,7,Hydroblast,372,1.66
+2025-01-20,8,Weather the Storm,343,1.53
+2025-01-20,9,Lightning Bolt,331,1.48
+2025-01-20,10,Pyroblast,311,1.39
+2025-01-27,1,Deadly Dispute,466,2.09
+2025-01-27,2,Ichor Wellspring,449,2.02
+2025-01-27,3,Snuff Out,441,1.98
+2025-01-27,4,Galvanic Blast,410,1.84
+2025-01-27,5,Counterspell,396,1.78
+2025-01-27,6,Hydroblast,384,1.73
+2025-01-27,7,Great Furnace,338,1.52
+2025-01-27,8,Malevolent Rumble,330,1.48
+2025-01-27,9,Weather the Storm,330,1.48
+2025-01-27,10,Lightning Bolt,320,1.44
+2025-02-03,1,Deadly Dispute,505,2.08
+2025-02-03,2,Ichor Wellspring,494,2.03
+2025-02-03,3,Snuff Out,491,2.02
+2025-02-03,4,Counterspell,424,1.74
+2025-02-03,5,Galvanic Blast,420,1.73
+2025-02-03,6,Hydroblast,403,1.66
+2025-02-03,7,Malevolent Rumble,360,1.48
+2025-02-03,8,Weather the Storm,355,1.46
+2025-02-03,9,Great Furnace,341,1.40
+2025-02-03,10,Lórien Revealed,336,1.38
+2025-02-10,1,Deadly Dispute,501,2.06
+2025-02-10,2,Ichor Wellspring,489,2.01
+2025-02-10,3,Snuff Out,489,2.01
+2025-02-10,4,Hydroblast,419,1.72
+2025-02-10,5,Counterspell,408,1.67
+2025-02-10,6,Malevolent Rumble,395,1.62
+2025-02-10,7,Galvanic Blast,378,1.55
+2025-02-10,8,Lórien Revealed,350,1.44
+2025-02-10,9,Weather the Storm,323,1.33
+2025-02-10,10,Great Furnace,305,1.25
+2025-02-17,1,Deadly Dispute,517,2.12
+2025-02-17,2,Ichor Wellspring,501,2.05
+2025-02-17,3,Snuff Out,480,1.97
+2025-02-17,4,Hydroblast,419,1.72
+2025-02-17,5,Malevolent Rumble,406,1.66
+2025-02-17,6,Counterspell,396,1.62
+2025-02-17,7,Galvanic Blast,377,1.54
+2025-02-17,8,Lórien Revealed,325,1.33
+2025-02-17,9,Great Furnace,305,1.25
+2025-02-17,10,Duress,294,1.20
+2025-02-24,1,Deadly Dispute,563,2.30
+2025-02-24,2,Ichor Wellspring,524,2.14
+2025-02-24,3,Snuff Out,482,1.97
+2025-02-24,4,Malevolent Rumble,418,1.71
+2025-02-24,5,Galvanic Blast,397,1.62
+2025-02-24,6,Hydroblast,357,1.46
+2025-02-24,7,Counterspell,344,1.41
+2025-02-24,8,Great Furnace,334,1.37
+2025-02-24,9,Duress,306,1.25
+2025-02-24,10,Weather the Storm,302,1.24
+2025-03-03,1,Deadly Dispute,600,2.45
+2025-03-03,2,Ichor Wellspring,548,2.24
+2025-03-03,3,Snuff Out,516,2.11
+2025-03-03,4,Malevolent Rumble,479,1.96
+2025-03-03,5,Galvanic Blast,375,1.53
+2025-03-03,6,Duress,337,1.38
+2025-03-03,7,Hydroblast,330,1.35
+2025-03-03,8,Eviscerator's Insight,321,1.31
+2025-03-03,9,Great Furnace,315,1.29
+2025-03-03,10,Twisted Landscape,309,1.26
+2025-03-10,1,Deadly Dispute,640,2.62
+2025-03-10,2,Ichor Wellspring,574,2.35
+2025-03-10,3,Snuff Out,553,2.26
+2025-03-10,4,Malevolent Rumble,474,1.94
+2025-03-10,5,Galvanic Blast,391,1.60
+2025-03-10,6,Eviscerator's Insight,351,1.44
+2025-03-10,7,Great Furnace,343,1.40
+2025-03-10,8,Duress,341,1.40
+2025-03-10,9,Twisted Landscape,329,1.35
+2025-03-10,10,Weather the Storm,326,1.33
+2025-03-17,1,Deadly Dispute,660,2.69
+2025-03-17,2,Ichor Wellspring,592,2.42
+2025-03-17,3,Snuff Out,542,2.21
+2025-03-17,4,Malevolent Rumble,449,1.83
+2025-03-17,5,Galvanic Blast,418,1.71
+2025-03-17,6,Great Furnace,370,1.51
+2025-03-17,7,Eviscerator's Insight,344,1.40
+2025-03-17,8,Duress,314,1.28
+2025-03-17,9,Weather the Storm,304,1.24
+2025-03-17,10,Twisted Landscape,298,1.22
+2025-03-24,1,Deadly Dispute,592,2.63
+2025-03-24,2,Ichor Wellspring,544,2.42
+2025-03-24,3,Snuff Out,510,2.27
+2025-03-24,4,Malevolent Rumble,397,1.77
+2025-03-24,5,Galvanic Blast,370,1.65
+2025-03-24,6,Great Furnace,323,1.44
+2025-03-24,7,Eviscerator's Insight,302,1.34
+2025-03-24,8,Duress,287,1.28
+2025-03-24,9,Weather the Storm,276,1.23
+2025-03-24,10,Hydroblast,275,1.22
+2025-03-31,1,Ichor Wellspring,452,2.02
+2025-03-31,2,Deadly Dispute,424,1.90
+2025-03-31,3,Snuff Out,384,1.72
+2025-03-31,4,Galvanic Blast,367,1.64
+2025-03-31,5,Great Furnace,342,1.53
+2025-03-31,6,Hydroblast,305,1.36
+2025-03-31,7,Malevolent Rumble,298,1.33
+2025-03-31,8,Counterspell,294,1.32
+2025-03-31,9,Relic of Progenitus,267,1.19
+2025-03-31,10,Duress,259,1.16
+2025-04-07,1,Ichor Wellspring,334,1.65
+2025-04-07,2,Galvanic Blast,332,1.64
+2025-04-07,3,Great Furnace,311,1.53
+2025-04-07,4,Hydroblast,283,1.40
+2025-04-07,5,Counterspell,278,1.37
+2025-04-07,6,Deadly Dispute,264,1.30
+2025-04-07,7,Lórien Revealed,263,1.30
+2025-04-07,8,Snuff Out,249,1.23
+2025-04-07,9,Blue Elemental Blast,245,1.21
+2025-04-07,10,Lightning Bolt,245,1.21
+2025-04-14,1,Lórien Revealed,326,1.62
+2025-04-14,2,Pyroblast,317,1.58
+2025-04-14,3,Hydroblast,296,1.47
+2025-04-14,4,Counterspell,295,1.47
+2025-04-14,5,Lightning Bolt,289,1.44
+2025-04-14,6,Galvanic Blast,288,1.43
+2025-04-14,7,Great Furnace,271,1.35
+2025-04-14,8,Dispel,268,1.33
+2025-04-14,9,Voldaren Epicure,252,1.25
+2025-04-14,10,Brainstorm,247,1.23
+2025-04-21,1,Pyroblast,348,1.75
+2025-04-21,2,Lórien Revealed,344,1.73
+2025-04-21,3,Lightning Bolt,316,1.59
+2025-04-21,4,Counterspell,307,1.54
+2025-04-21,5,Dispel,294,1.48
+2025-04-21,6,Hydroblast,294,1.48
+2025-04-21,7,Relic of Progenitus,277,1.39
+2025-04-21,8,Galvanic Blast,276,1.38
+2025-04-21,9,Voldaren Epicure,268,1.34
+2025-04-21,10,Brainstorm,264,1.32
+2025-05-05,1,Pyroblast,264,1.90
+2025-05-05,2,Lightning Bolt,240,1.73
+2025-05-05,3,Lórien Revealed,219,1.57
+2025-05-05,4,Relic of Progenitus,211,1.52
+2025-05-05,5,Counterspell,197,1.42
+2025-05-05,6,Hydroblast,190,1.37
+2025-05-05,7,Voldaren Epicure,188,1.35
+2025-05-05,8,Galvanic Blast,180,1.29
+2025-05-05,9,Dispel,175,1.26
+2025-05-05,10,Brainstorm,174,1.25
+2025-05-12,1,Pyroblast,205,1.47
+2025-05-12,2,Relic of Progenitus,205,1.47
+2025-05-12,3,Lightning Bolt,194,1.39
+2025-05-12,4,Counterspell,192,1.38
+2025-05-12,5,Lórien Revealed,188,1.35
+2025-05-12,6,Brainstorm,179,1.29
+2025-05-12,7,Galvanic Blast,172,1.24
+2025-05-12,8,Hydroblast,169,1.22
+2025-05-12,9,Blue Elemental Blast,165,1.19
+2025-05-12,10,Great Furnace,160,1.15
+2025-05-19,1,Lightning Bolt,239,1.50
+2025-05-19,2,Pyroblast,233,1.47
+2025-05-19,3,Lórien Revealed,232,1.46
+2025-05-19,4,Brainstorm,230,1.45
+2025-05-19,5,Counterspell,224,1.41
+2025-05-19,6,Hydroblast,210,1.32
+2025-05-19,7,Galvanic Blast,204,1.28
+2025-05-19,8,Relic of Progenitus,204,1.28
+2025-05-19,9,Voldaren Epicure,196,1.23
+2025-05-19,10,Great Furnace,186,1.17
+2025-05-26,1,Pyroblast,350,1.60
+2025-05-26,2,Lightning Bolt,344,1.57
+2025-05-26,3,Lórien Revealed,342,1.57
+2025-05-26,4,Brainstorm,330,1.51
+2025-05-26,5,Counterspell,308,1.41
+2025-05-26,6,Hydroblast,301,1.38
+2025-05-26,7,Voldaren Epicure,292,1.34
+2025-05-26,8,Relic of Progenitus,266,1.22
+2025-05-26,9,Galvanic Blast,260,1.19
+2025-05-26,10,Blue Elemental Blast,248,1.14
+2025-06-02,1,Lightning Bolt,430,1.81
+2025-06-02,2,Pyroblast,414,1.74
+2025-06-02,3,Voldaren Epicure,384,1.62
+2025-06-02,4,Lórien Revealed,368,1.55
+2025-06-02,5,Brainstorm,347,1.46
+2025-06-02,6,Hydroblast,345,1.45
+2025-06-02,7,Counterspell,344,1.45
+2025-06-02,8,Blue Elemental Blast,309,1.30
+2025-06-02,9,Galvanic Blast,280,1.18
+2025-06-02,10,Annul,271,1.14
+2025-06-09,1,Lightning Bolt,460,1.94
+2025-06-09,2,Pyroblast,441,1.86
+2025-06-09,3,Voldaren Epicure,404,1.71
+2025-06-09,4,Lórien Revealed,402,1.70
+2025-06-09,5,Brainstorm,359,1.52
+2025-06-09,6,Hydroblast,359,1.52
+2025-06-09,7,Counterspell,332,1.40
+2025-06-09,8,Sneaky Snacker,328,1.39
+2025-06-09,9,Grab the Prize,296,1.25
+2025-06-09,10,Fiery Temper,292,1.23
+2025-06-16,1,Pyroblast,488,2.05
+2025-06-16,2,Lightning Bolt,434,1.83
+2025-06-16,3,Lórien Revealed,399,1.68
+2025-06-16,4,Hydroblast,396,1.67
+2025-06-16,5,Voldaren Epicure,380,1.60
+2025-06-16,6,Brainstorm,352,1.48
+2025-06-16,7,Counterspell,352,1.48
+2025-06-16,8,Sneaky Snacker,332,1.40
+2025-06-16,9,Blue Elemental Blast,309,1.30
+2025-06-16,10,Grab the Prize,304,1.28
+2025-06-23,1,Pyroblast,505,2.12
+2025-06-23,2,Lightning Bolt,421,1.77
+2025-06-23,3,Hydroblast,413,1.73
+2025-06-23,4,Lórien Revealed,371,1.56
+2025-06-23,5,Voldaren Epicure,364,1.53
+2025-06-23,6,Counterspell,352,1.48
+2025-06-23,7,Ichor Wellspring,338,1.42
+2025-06-23,8,Blue Elemental Blast,334,1.40
+2025-06-23,9,Brainstorm,332,1.39
+2025-06-23,10,Duress,324,1.36
+2025-06-30,1,Pyroblast,485,2.04
+2025-06-30,2,Hydroblast,430,1.81
+2025-06-30,3,Lightning Bolt,389,1.63
+2025-06-30,4,Lórien Revealed,372,1.56
+2025-06-30,5,Counterspell,368,1.55
+2025-06-30,6,Brainstorm,340,1.43
+2025-06-30,7,Ichor Wellspring,332,1.39
+2025-06-30,8,Blue Elemental Blast,325,1.36
+2025-06-30,9,Duress,317,1.33
+2025-06-30,10,Voldaren Epicure,316,1.33
+2025-07-07,1,Pyroblast,505,2.12
+2025-07-07,2,Hydroblast,437,1.83
+2025-07-07,3,Lightning Bolt,413,1.73
+2025-07-07,4,Counterspell,380,1.59
+2025-07-07,5,Lórien Revealed,361,1.51
+2025-07-07,6,Brainstorm,336,1.41
+2025-07-07,7,Blue Elemental Blast,332,1.39
+2025-07-07,8,Voldaren Epicure,328,1.37
+2025-07-07,9,Ichor Wellspring,315,1.32
+2025-07-07,10,Annul,296,1.24
+2025-07-14,1,Pyroblast,507,2.12
+2025-07-14,2,Lightning Bolt,427,1.79
+2025-07-14,3,Hydroblast,415,1.74
+2025-07-14,4,Lórien Revealed,378,1.58
+2025-07-14,5,Counterspell,360,1.51
+2025-07-14,6,Blue Elemental Blast,343,1.44
+2025-07-14,7,Brainstorm,343,1.44
+2025-07-14,8,Voldaren Epicure,328,1.37
+2025-07-14,9,Ichor Wellspring,304,1.27
+2025-07-14,10,Nihil Spellbomb,285,1.19
+2025-07-21,1,Pyroblast,500,2.09
+2025-07-21,2,Hydroblast,436,1.82
+2025-07-21,3,Lórien Revealed,422,1.76
+2025-07-21,4,Lightning Bolt,416,1.74
+2025-07-21,5,Brainstorm,362,1.51
+2025-07-21,6,Counterspell,360,1.50
+2025-07-21,7,Blue Elemental Blast,314,1.31
+2025-07-21,8,Voldaren Epicure,300,1.25
+2025-07-21,9,Red Elemental Blast,285,1.19
+2025-07-21,10,Weather the Storm,285,1.19
+2025-07-28,1,Pyroblast,517,2.14
+2025-07-28,2,Hydroblast,465,1.93
+2025-07-28,3,Lórien Revealed,437,1.81
+2025-07-28,4,Brainstorm,373,1.55
+2025-07-28,5,Lightning Bolt,373,1.55
+2025-07-28,6,Counterspell,348,1.44
+2025-07-28,7,Weather the Storm,305,1.26
+2025-07-28,8,Blue Elemental Blast,293,1.22
+2025-07-28,9,Red Elemental Blast,275,1.14
+2025-07-28,10,Ichor Wellspring,265,1.10
+2025-08-04,1,Hydroblast,515,2.13
+2025-08-04,2,Pyroblast,514,2.13
+2025-08-04,3,Lórien Revealed,467,1.93
+2025-08-04,4,Brainstorm,403,1.67
+2025-08-04,5,Counterspell,356,1.47
+2025-08-04,6,Lightning Bolt,325,1.35
+2025-08-04,7,Weather the Storm,317,1.31
+2025-08-04,8,Blue Elemental Blast,279,1.15
+2025-08-04,9,Ichor Wellspring,275,1.14
+2025-08-04,10,Nihil Spellbomb,266,1.10
+2025-08-11,1,Hydroblast,543,2.25
+2025-08-11,2,Lórien Revealed,481,1.99
+2025-08-11,3,Pyroblast,470,1.94
+2025-08-11,4,Brainstorm,426,1.76
+2025-08-11,5,Counterspell,352,1.46
+2025-08-11,6,Lightning Bolt,294,1.22
+2025-08-11,7,Weather the Storm,286,1.18
+2025-08-11,8,Blue Elemental Blast,273,1.13
+2025-08-11,9,Nihil Spellbomb,269,1.11
+2025-08-11,10,Red Elemental Blast,266,1.10
+2025-08-18,1,Hydroblast,523,2.17
+2025-08-18,2,Pyroblast,481,2.00
+2025-08-18,3,Lórien Revealed,460,1.91
+2025-08-18,4,Brainstorm,420,1.74
+2025-08-18,5,Counterspell,356,1.48
+2025-08-18,6,Lightning Bolt,301,1.25
+2025-08-18,7,Blue Elemental Blast,295,1.22
+2025-08-18,8,Nihil Spellbomb,287,1.19
+2025-08-18,9,Weather the Storm,284,1.18
+2025-08-18,10,Red Elemental Blast,258,1.07
+2025-08-25,1,Hydroblast,498,2.07
+2025-08-25,2,Pyroblast,489,2.04
+2025-08-25,3,Lórien Revealed,463,1.93
+2025-08-25,4,Brainstorm,428,1.78
+2025-08-25,5,Counterspell,372,1.55
+2025-08-25,6,Lightning Bolt,353,1.47
+2025-08-25,7,Blue Elemental Blast,309,1.29
+2025-08-25,8,Weather the Storm,295,1.23
+2025-08-25,9,Nihil Spellbomb,293,1.22
+2025-08-25,10,Red Elemental Blast,293,1.22
+2025-09-01,1,Pyroblast,511,2.13
+2025-09-01,2,Lórien Revealed,450,1.88
+2025-09-01,3,Hydroblast,446,1.86
+2025-09-01,4,Brainstorm,412,1.72
+2025-09-01,5,Lightning Bolt,391,1.63
+2025-09-01,6,Counterspell,356,1.48
+2025-09-01,7,Voldaren Epicure,320,1.33
+2025-09-01,8,Blue Elemental Blast,315,1.31
+2025-09-01,9,Weather the Storm,301,1.25
+2025-09-01,10,Duress,300,1.25
+2025-09-08,1,Pyroblast,548,2.28
+2025-09-08,2,Hydroblast,454,1.89
+2025-09-08,3,Lórien Revealed,444,1.85
+2025-09-08,4,Brainstorm,399,1.66
+2025-09-08,5,Counterspell,396,1.65
+2025-09-08,6,Lightning Bolt,394,1.64
+2025-09-08,7,Duress,345,1.43
+2025-09-08,8,Blue Elemental Blast,336,1.40
+2025-09-08,9,Voldaren Epicure,326,1.35
+2025-09-08,10,Weather the Storm,324,1.35
+2025-09-15,1,Pyroblast,483,2.19
+2025-09-15,2,Lórien Revealed,426,1.93
+2025-09-15,3,Hydroblast,425,1.93
+2025-09-15,4,Counterspell,400,1.81
+2025-09-15,5,Brainstorm,382,1.73
+2025-09-15,6,Lightning Bolt,361,1.64
+2025-09-15,7,Blue Elemental Blast,335,1.52
+2025-09-15,8,Duress,304,1.38
+2025-09-15,9,Voldaren Epicure,298,1.35
+2025-09-15,10,Cast Down,294,1.33
+2025-09-22,1,Pyroblast,463,2.10
+2025-09-22,2,Hydroblast,418,1.89
+2025-09-22,3,Lórien Revealed,413,1.87
+2025-09-22,4,Counterspell,392,1.78
+2025-09-22,5,Brainstorm,363,1.64
+2025-09-22,6,Blue Elemental Blast,334,1.51
+2025-09-22,7,Cast Down,322,1.46
+2025-09-22,8,Ichor Wellspring,315,1.43
+2025-09-22,9,Lightning Bolt,309,1.40
+2025-09-22,10,Fanatical Offering,304,1.38
+2025-09-29,1,Pyroblast,455,2.06
+2025-09-29,2,Hydroblast,440,1.99
+2025-09-29,3,Counterspell,404,1.83
+2025-09-29,4,Lórien Revealed,385,1.74
+2025-09-29,5,Blue Elemental Blast,361,1.63
+2025-09-29,6,Brainstorm,337,1.53
+2025-09-29,7,Cast Down,328,1.48
+2025-09-29,8,Ichor Wellspring,314,1.42
+2025-09-29,9,Fanatical Offering,304,1.38
+2025-09-29,10,Weather the Storm,296,1.34
+2025-10-06,1,Hydroblast,439,1.99
+2025-10-06,2,Pyroblast,430,1.95
+2025-10-06,3,Lórien Revealed,368,1.67
+2025-10-06,4,Counterspell,356,1.61
+2025-10-06,5,Blue Elemental Blast,320,1.45
+2025-10-06,6,Brainstorm,318,1.44
+2025-10-06,7,Cast Down,318,1.44
+2025-10-06,8,Ichor Wellspring,306,1.39
+2025-10-06,9,Refurbished Familiar,300,1.36
+2025-10-06,10,Nihil Spellbomb,289,1.31
+2025-10-13,1,Hydroblast,492,2.04
+2025-10-13,2,Pyroblast,461,1.91
+2025-10-13,3,Lórien Revealed,408,1.69
+2025-10-13,4,Counterspell,371,1.54
+2025-10-13,5,Brainstorm,346,1.43
+2025-10-13,6,Blue Elemental Blast,328,1.36
+2025-10-13,7,Cast Down,316,1.31
+2025-10-13,8,Ichor Wellspring,314,1.30
+2025-10-13,9,Nihil Spellbomb,313,1.30
+2025-10-13,10,Refurbished Familiar,304,1.26
+2025-10-20,1,Hydroblast,520,2.15
+2025-10-20,2,Pyroblast,485,2.00
+2025-10-20,3,Lórien Revealed,435,1.80
+2025-10-20,4,Counterspell,379,1.57
+2025-10-20,5,Brainstorm,355,1.47
+2025-10-20,6,Nihil Spellbomb,339,1.40
+2025-10-20,7,Lightning Bolt,326,1.35
+2025-10-20,8,Blue Elemental Blast,321,1.33
+2025-10-20,9,Ichor Wellspring,315,1.30
+2025-10-20,10,Cast Down,306,1.26
+2025-10-27,1,Hydroblast,496,2.04
+2025-10-27,2,Pyroblast,491,2.02
+2025-10-27,3,Lórien Revealed,459,1.89
+2025-10-27,4,Brainstorm,369,1.52
+2025-10-27,5,Counterspell,347,1.43
+2025-10-27,6,Lightning Bolt,341,1.41
+2025-10-27,7,Nihil Spellbomb,336,1.38
+2025-10-27,8,Ichor Wellspring,309,1.27
+2025-10-27,9,Drossforge Bridge,301,1.24
+2025-10-27,10,Blue Elemental Blast,290,1.20
+2025-11-03,1,Pyroblast,528,2.18
+2025-11-03,2,Hydroblast,478,1.97
+2025-11-03,3,Lórien Revealed,477,1.97
+2025-11-03,4,Brainstorm,397,1.64
+2025-11-03,5,Lightning Bolt,381,1.57
+2025-11-03,6,Counterspell,371,1.53
+2025-11-03,7,Nihil Spellbomb,325,1.34
+2025-11-03,8,Voldaren Epicure,313,1.29
+2025-11-03,9,Blue Elemental Blast,311,1.28
+2025-11-03,10,Ichor Wellspring,306,1.26
+2025-11-10,1,Pyroblast,633,2.23
+2025-11-10,2,Hydroblast,535,1.88
+2025-11-10,3,Lórien Revealed,525,1.85
+2025-11-10,4,Brainstorm,448,1.58
+2025-11-10,5,Lightning Bolt,440,1.55
+2025-11-10,6,Counterspell,436,1.53
+2025-11-10,7,Ichor Wellspring,423,1.49
+2025-11-10,8,Nihil Spellbomb,413,1.45
+2025-11-10,9,Cast Down,369,1.30
+2025-11-10,10,Drossforge Bridge,361,1.27
+2025-11-17,1,Pyroblast,652,2.15
+2025-11-17,2,Hydroblast,534,1.76
+2025-11-17,3,Lórien Revealed,523,1.72
+2025-11-17,4,Lightning Bolt,479,1.58
+2025-11-17,5,Brainstorm,455,1.50
+2025-11-17,6,Ichor Wellspring,452,1.49
+2025-11-17,7,Counterspell,448,1.48
+2025-11-17,8,Nihil Spellbomb,423,1.39
+2025-11-17,9,Voldaren Epicure,406,1.34
+2025-11-17,10,Cast Down,397,1.31
+2025-11-24,1,Pyroblast,687,2.13
+2025-11-24,2,Hydroblast,591,1.83
+2025-11-24,3,Lórien Revealed,536,1.66
+2025-11-24,4,Lightning Bolt,529,1.64
+2025-11-24,5,Ichor Wellspring,504,1.56
+2025-11-24,6,Counterspell,496,1.54
+2025-11-24,7,Nihil Spellbomb,484,1.50
+2025-11-24,8,Cast Down,472,1.46
+2025-11-24,9,Brainstorm,460,1.42
+2025-11-24,10,Voldaren Epicure,442,1.37
+2025-12-01,1,Pyroblast,727,2.11
+2025-12-01,2,Hydroblast,616,1.79
+2025-12-01,3,Lightning Bolt,584,1.70
+2025-12-01,4,Lórien Revealed,548,1.59
+2025-12-01,5,Nihil Spellbomb,514,1.49
+2025-12-01,6,Ichor Wellspring,513,1.49
+2025-12-01,7,Counterspell,509,1.48
+2025-12-01,8,Sneaky Snacker,503,1.46
+2025-12-01,9,Cast Down,489,1.42
+2025-12-01,10,Voldaren Epicure,486,1.41
+2025-12-08,1,Pyroblast,700,2.17
+2025-12-08,2,Lightning Bolt,598,1.85
+2025-12-08,3,Hydroblast,581,1.80
+2025-12-08,4,Lórien Revealed,533,1.65
+2025-12-08,5,Sneaky Snacker,499,1.55
+2025-12-08,6,Voldaren Epicure,497,1.54
+2025-12-08,7,Counterspell,484,1.50
+2025-12-08,8,Red Elemental Blast,466,1.44
+2025-12-08,9,Nihil Spellbomb,450,1.39
+2025-12-08,10,Brainstorm,438,1.36
+2025-12-15,1,Pyroblast,709,2.20
+2025-12-15,2,Hydroblast,635,1.97
+2025-12-15,3,Lightning Bolt,587,1.82
+2025-12-15,4,Lórien Revealed,565,1.75
+2025-12-15,5,Counterspell,525,1.63
+2025-12-15,6,Sneaky Snacker,500,1.55
+2025-12-15,7,Voldaren Epicure,496,1.54
+2025-12-15,8,Brainstorm,461,1.43
+2025-12-15,9,Red Elemental Blast,456,1.41
+2025-12-15,10,Blue Elemental Blast,451,1.40
+2025-12-22,1,Pyroblast,720,2.24
+2025-12-22,2,Hydroblast,631,1.96
+2025-12-22,3,Lightning Bolt,624,1.94
+2025-12-22,4,Lórien Revealed,554,1.72
+2025-12-22,5,Voldaren Epicure,553,1.72
+2025-12-22,6,Counterspell,521,1.62
+2025-12-22,7,Sneaky Snacker,504,1.57
+2025-12-22,8,Brainstorm,471,1.47
+2025-12-22,9,Red Elemental Blast,460,1.43
+2025-12-22,10,Blue Elemental Blast,431,1.34
+2025-12-29,1,Pyroblast,677,2.11
+2025-12-29,2,Hydroblast,640,1.99
+2025-12-29,3,Lightning Bolt,613,1.91
+2025-12-29,4,Voldaren Epicure,555,1.73
+2025-12-29,5,Lórien Revealed,551,1.72
+2025-12-29,6,Counterspell,520,1.62
+2025-12-29,7,Sneaky Snacker,472,1.47
+2025-12-29,8,Brainstorm,471,1.47
+2025-12-29,9,Red Elemental Blast,466,1.45
+2025-12-29,10,Blue Elemental Blast,454,1.42
+2026-01-05,1,Hydroblast,644,2.01
+2026-01-05,2,Pyroblast,638,1.99
+2026-01-05,3,Lightning Bolt,549,1.71
+2026-01-05,4,Voldaren Epicure,512,1.60
+2026-01-05,5,Lórien Revealed,502,1.57
+2026-01-05,6,Counterspell,493,1.54
+2026-01-05,7,Blue Elemental Blast,440,1.37
+2026-01-05,8,Brainstorm,433,1.35
+2026-01-05,9,Sneaky Snacker,432,1.35
+2026-01-05,10,Red Elemental Blast,415,1.30
+2026-01-12,1,Hydroblast,620,1.93
+2026-01-12,2,Pyroblast,577,1.80
+2026-01-12,3,Lightning Bolt,493,1.54
+2026-01-12,4,Counterspell,488,1.52
+2026-01-12,5,Lórien Revealed,481,1.50
+2026-01-12,6,Voldaren Epicure,446,1.39
+2026-01-12,7,Brainstorm,432,1.35
+2026-01-12,8,Blue Elemental Blast,427,1.33
+2026-01-12,9,Nihil Spellbomb,418,1.30
+2026-01-12,10,Sneaky Snacker,408,1.27
+2026-01-19,1,Hydroblast,594,1.84
+2026-01-19,2,Pyroblast,509,1.58
+2026-01-19,3,Counterspell,492,1.52
+2026-01-19,4,Lórien Revealed,467,1.45
+2026-01-19,5,Nihil Spellbomb,465,1.44
+2026-01-19,6,Blue Elemental Blast,457,1.41
+2026-01-19,7,Lightning Bolt,437,1.35
+2026-01-19,8,Brainstorm,411,1.27
+2026-01-19,9,Ichor Wellspring,397,1.23
+2026-01-19,10,Red Elemental Blast,395,1.22
+2026-01-26,1,Hydroblast,572,1.89
+2026-01-26,2,Counterspell,500,1.66
+2026-01-26,3,Pyroblast,459,1.52
+2026-01-26,4,Blue Elemental Blast,447,1.48
+2026-01-26,5,Lórien Revealed,444,1.47
+2026-01-26,6,Lightning Bolt,419,1.39
+2026-01-26,7,Nihil Spellbomb,413,1.37
+2026-01-26,8,Brainstorm,396,1.31
+2026-01-26,9,Ichor Wellspring,365,1.21
+2026-01-26,10,Cast Down,359,1.19
+2026-02-02,1,Hydroblast,560,1.85
+2026-02-02,2,Counterspell,540,1.79
+2026-02-02,3,Blue Elemental Blast,477,1.58
+2026-02-02,4,Lórien Revealed,477,1.58
+2026-02-02,5,Pyroblast,461,1.53
+2026-02-02,6,Lightning Bolt,454,1.50
+2026-02-02,7,Brainstorm,434,1.44
+2026-02-02,8,Nihil Spellbomb,397,1.31
+2026-02-02,9,Voldaren Epicure,390,1.29
+2026-02-02,10,Red Elemental Blast,381,1.26
+2026-02-09,1,Lightning Bolt,533,1.76
+2026-02-09,2,Counterspell,531,1.76
+2026-02-09,3,Hydroblast,530,1.75
+2026-02-09,4,Pyroblast,525,1.74
+2026-02-09,5,Lórien Revealed,477,1.58
+2026-02-09,6,Relic of Progenitus,449,1.49
+2026-02-09,7,Blue Elemental Blast,448,1.48
+2026-02-09,8,Voldaren Epicure,434,1.44
+2026-02-09,9,Brainstorm,433,1.43
+2026-02-09,10,Red Elemental Blast,417,1.38
+2026-02-16,1,Hydroblast,562,1.86
+2026-02-16,2,Pyroblast,557,1.84
+2026-02-16,3,Counterspell,545,1.80
+2026-02-16,4,Lightning Bolt,519,1.72
+2026-02-16,5,Lórien Revealed,489,1.62
+2026-02-16,6,Relic of Progenitus,470,1.56
+2026-02-16,7,Brainstorm,444,1.47
+2026-02-16,8,Blue Elemental Blast,433,1.43
+2026-02-16,9,Voldaren Epicure,433,1.43
+2026-02-16,10,Red Elemental Blast,409,1.35
+2026-02-23,1,Pyroblast,616,1.91
+2026-02-23,2,Lightning Bolt,572,1.77
+2026-02-23,3,Hydroblast,550,1.70
+2026-02-23,4,Counterspell,524,1.62
+2026-02-23,5,Relic of Progenitus,515,1.59
+2026-02-23,6,Voldaren Epicure,500,1.55
+2026-02-23,7,Lórien Revealed,479,1.48
+2026-02-23,8,Brainstorm,439,1.36
+2026-02-23,9,Red Elemental Blast,430,1.33
+2026-02-23,10,Nihil Spellbomb,424,1.31
+2026-03-02,1,Pyroblast,570,1.77
+2026-03-02,2,Hydroblast,542,1.68
+2026-03-02,3,Lightning Bolt,533,1.65
+2026-03-02,4,Relic of Progenitus,525,1.63
+2026-03-02,5,Counterspell,484,1.50
+2026-03-02,6,Voldaren Epicure,460,1.43
+2026-03-02,7,Lórien Revealed,441,1.37
+2026-03-02,8,Nihil Spellbomb,411,1.27
+2026-03-02,9,Red Elemental Blast,410,1.27
+2026-03-02,10,Brainstorm,398,1.23
+2026-03-09,1,Hydroblast,539,1.67
+2026-03-09,2,Pyroblast,539,1.67
+2026-03-09,3,Lightning Bolt,500,1.55
+2026-03-09,4,Relic of Progenitus,481,1.49
+2026-03-09,5,Voldaren Epicure,455,1.41
+2026-03-09,6,Counterspell,433,1.34
+2026-03-09,7,Nihil Spellbomb,425,1.32
+2026-03-09,8,Lórien Revealed,408,1.26
+2026-03-09,9,Red Elemental Blast,386,1.20
+2026-03-09,10,Sneaky Snacker,382,1.18
+2026-03-16,1,Pyroblast,524,1.62
+2026-03-16,2,Hydroblast,511,1.58
+2026-03-16,3,Lightning Bolt,504,1.56
+2026-03-16,4,Relic of Progenitus,476,1.48
+2026-03-16,5,Voldaren Epicure,443,1.37
+2026-03-16,6,Counterspell,411,1.27
+2026-03-16,7,Sneaky Snacker,409,1.27
+2026-03-16,8,Nihil Spellbomb,402,1.25
+2026-03-16,9,Lórien Revealed,400,1.24
+2026-03-16,10,Generous Ent,390,1.21
+2026-03-23,1,Hydroblast,538,1.67
+2026-03-23,2,Pyroblast,495,1.53
+2026-03-23,3,Counterspell,439,1.36
+2026-03-23,4,Lórien Revealed,436,1.35
+2026-03-23,5,Lightning Bolt,432,1.34
+2026-03-23,6,Relic of Progenitus,417,1.29
+2026-03-23,7,Generous Ent,414,1.28
+2026-03-23,8,Brainstorm,401,1.24
+2026-03-23,9,Avenging Hunter,397,1.23
+2026-03-23,10,Nihil Spellbomb,393,1.22
+2026-03-30,1,Hydroblast,523,1.62
+2026-03-30,2,Pyroblast,522,1.61
+2026-03-30,3,Sneaky Snacker,457,1.41
+2026-03-30,4,Lórien Revealed,451,1.39
+2026-03-30,5,Lightning Bolt,448,1.38
+2026-03-30,6,Counterspell,430,1.33
+2026-03-30,7,Brainstorm,418,1.29
+2026-03-30,8,Nihil Spellbomb,414,1.28
+2026-03-30,9,Generous Ent,399,1.23
+2026-03-30,10,Relic of Progenitus,385,1.19
+2026-04-06,1,Hydroblast,540,1.67
+2026-04-06,2,Pyroblast,511,1.58
+2026-04-06,3,Lórien Revealed,491,1.52
+2026-04-06,4,Sneaky Snacker,480,1.48
+2026-04-06,5,Counterspell,464,1.43
+2026-04-06,6,Nihil Spellbomb,452,1.40
+2026-04-06,7,Brainstorm,443,1.37
+2026-04-06,8,Lightning Bolt,432,1.33
+2026-04-06,9,Cast Down,427,1.32
+2026-04-06,10,Relic of Progenitus,401,1.24
+2026-04-13,1,Hydroblast,539,1.66
+2026-04-13,2,Pyroblast,515,1.58
+2026-04-13,3,Sneaky Snacker,489,1.50
+2026-04-13,4,Lórien Revealed,475,1.46
+2026-04-13,5,Cast Down,472,1.45
+2026-04-13,6,Nihil Spellbomb,472,1.45
+2026-04-13,7,Counterspell,448,1.38
+2026-04-13,8,Brainstorm,427,1.31
+2026-04-13,9,Lightning Bolt,426,1.31
+2026-04-13,10,Ichor Wellspring,425,1.31
+2026-04-20,1,Sneaky Snacker,526,1.62
+2026-04-20,2,Cast Down,514,1.58
+2026-04-20,3,Hydroblast,507,1.56
+2026-04-20,4,Pyroblast,503,1.55
+2026-04-20,5,Nihil Spellbomb,484,1.49
+2026-04-20,6,Lightning Bolt,464,1.43
+2026-04-20,7,Ichor Wellspring,458,1.41
+2026-04-20,8,Weather the Storm,453,1.39
+2026-04-20,9,Lórien Revealed,432,1.33
+2026-04-20,10,Relic of Progenitus,415,1.28
+2026-04-27,1,Sneaky Snacker,551,1.70
+2026-04-27,2,Lightning Bolt,532,1.64
+2026-04-27,3,Pyroblast,501,1.55
+2026-04-27,4,Cast Down,497,1.53
+2026-04-27,5,Hydroblast,490,1.51
+2026-04-27,6,Nihil Spellbomb,470,1.45
+2026-04-27,7,Ichor Wellspring,459,1.42
+2026-04-27,8,Weather the Storm,452,1.39
+2026-04-27,9,Relic of Progenitus,420,1.30
+2026-04-27,10,Voldaren Epicure,415,1.28
+2026-05-04,1,Lightning Bolt,547,1.68
+2026-05-04,2,Sneaky Snacker,515,1.58
+2026-05-04,3,Hydroblast,484,1.49
+2026-05-04,4,Pyroblast,479,1.47
+2026-05-04,5,Weather the Storm,464,1.43
+2026-05-04,6,Cast Down,457,1.41
+2026-05-04,7,Voldaren Epicure,442,1.36
+2026-05-04,8,Ichor Wellspring,432,1.33
+2026-05-04,9,Nihil Spellbomb,425,1.31
+2026-05-04,10,Relic of Progenitus,424,1.30
+2026-05-11,1,Lightning Bolt,523,1.61
+2026-05-11,2,Hydroblast,515,1.59
+2026-05-11,3,Sneaky Snacker,471,1.45
+2026-05-11,4,Relic of Progenitus,457,1.41
+2026-05-11,5,Weather the Storm,452,1.39
+2026-05-11,6,Pyroblast,449,1.38
+2026-05-11,7,Cast Down,435,1.34
+2026-05-11,8,Voldaren Epicure,430,1.32
+2026-05-11,9,Lórien Revealed,421,1.30
+2026-05-11,10,Nihil Spellbomb,397,1.22
+2026-05-18,1,Hydroblast,563,1.73
+2026-05-18,2,Lightning Bolt,492,1.51
+2026-05-18,3,Pyroblast,455,1.40
+2026-05-18,4,Lórien Revealed,442,1.36
+2026-05-18,5,Sneaky Snacker,431,1.33
+2026-05-18,6,Relic of Progenitus,428,1.32
+2026-05-18,7,Weather the Storm,417,1.28
+2026-05-18,8,Counterspell,411,1.26
+2026-05-18,9,Voldaren Epicure,406,1.25
+2026-05-18,10,Galvanic Blast,403,1.24
+2026-05-25,1,Hydroblast,629,1.93
+2026-05-25,2,Lórien Revealed,488,1.50
+2026-05-25,3,Counterspell,460,1.41
+2026-05-25,4,Pyroblast,454,1.40
+2026-05-25,5,Blue Elemental Blast,444,1.36
+2026-05-25,6,Weather the Storm,443,1.36
+2026-05-25,7,Relic of Progenitus,434,1.33
+2026-05-25,8,Lightning Bolt,431,1.32
+2026-05-25,9,Brainstorm,430,1.32
+2026-05-25,10,Nihil Spellbomb,393,1.21
+2026-06-01,1,Hydroblast,648,2.00
+2026-06-01,2,Lórien Revealed,520,1.61
+2026-06-01,3,Counterspell,496,1.53
+2026-06-01,4,Pyroblast,491,1.52
+2026-06-01,5,Weather the Storm,447,1.38
+2026-06-01,6,Brainstorm,445,1.38
+2026-06-01,7,Blue Elemental Blast,428,1.32
+2026-06-01,8,Lightning Bolt,426,1.32
+2026-06-01,9,Relic of Progenitus,418,1.29
+2026-06-01,10,Sneaky Snacker,384,1.19
+2026-06-08,1,Hydroblast,649,2.02
+2026-06-08,2,Counterspell,544,1.69
+2026-06-08,3,Lórien Revealed,539,1.68
+2026-06-08,4,Pyroblast,527,1.64
+2026-06-08,5,Lightning Bolt,492,1.53
+2026-06-08,6,Brainstorm,463,1.44
+2026-06-08,7,Weather the Storm,424,1.32
+2026-06-08,8,Voldaren Epicure,420,1.31
+2026-06-08,9,Sneaky Snacker,412,1.28
+2026-06-08,10,Relic of Progenitus,404,1.26
+2026-06-15,1,Hydroblast,651,2.03
+2026-06-15,2,Counterspell,580,1.81
+2026-06-15,3,Lórien Revealed,565,1.76
+2026-06-15,4,Pyroblast,525,1.64
+2026-06-15,5,Lightning Bolt,518,1.62
+2026-06-15,6,Brainstorm,492,1.54
+2026-06-15,7,Voldaren Epicure,450,1.40
+2026-06-15,8,Relic of Progenitus,445,1.39
+2026-06-15,9,Sneaky Snacker,440,1.37
+2026-06-15,10,Blue Elemental Blast,397,1.24
+2026-06-22,1,Hydroblast,696,1.92
+2026-06-22,2,Pyroblast,683,1.88
+2026-06-22,3,Lightning Bolt,647,1.78
+2026-06-22,4,Lórien Revealed,629,1.73
+2026-06-22,5,Counterspell,628,1.73
+2026-06-22,6,Sneaky Snacker,568,1.57
+2026-06-22,7,Brainstorm,515,1.42
+2026-06-22,8,Voldaren Epicure,504,1.39
+2026-06-22,9,Relic of Progenitus,470,1.30
+2026-06-22,10,Blue Elemental Blast,460,1.27
+2026-06-29,1,Pyroblast,742,1.93
+2026-06-29,2,Hydroblast,741,1.93
+2026-06-29,3,Lightning Bolt,689,1.79
+2026-06-29,4,Lórien Revealed,668,1.74
+2026-06-29,5,Counterspell,656,1.71
+2026-06-29,6,Sneaky Snacker,621,1.62
+2026-06-29,7,Brainstorm,536,1.39
+2026-06-29,8,Voldaren Epicure,516,1.34
+2026-06-29,9,Relic of Progenitus,509,1.32
+2026-06-29,10,Blue Elemental Blast,480,1.25
+2026-07-06,1,Pyroblast,799,1.97
+2026-07-06,2,Hydroblast,734,1.81
+2026-07-06,3,Lightning Bolt,723,1.79
+2026-07-06,4,Sneaky Snacker,692,1.71
+2026-07-06,5,Lórien Revealed,662,1.64
+2026-07-06,6,Counterspell,640,1.58
+2026-07-06,7,Relic of Progenitus,583,1.44
+2026-07-06,8,Voldaren Epicure,536,1.32
+2026-07-06,9,Brainstorm,523,1.29
+2026-07-06,10,Blue Elemental Blast,499,1.23
+2026-07-13,1,Pyroblast,867,2.05
+2026-07-13,2,Lightning Bolt,792,1.87
+2026-07-13,3,Hydroblast,748,1.76
+2026-07-13,4,Sneaky Snacker,748,1.76
+2026-07-13,5,Lórien Revealed,706,1.67
+2026-07-13,6,Relic of Progenitus,666,1.57
+2026-07-13,7,Counterspell,664,1.57
+2026-07-13,8,Voldaren Epicure,554,1.31
+2026-07-13,9,Brainstorm,553,1.30
+2026-07-13,10,Red Elemental Blast,536,1.26
+2026-07-20,1,Pyroblast,767,1.91
+2026-07-20,2,Hydroblast,721,1.80
+2026-07-20,3,Lightning Bolt,698,1.74
+2026-07-20,4,Lórien Revealed,681,1.70
+2026-07-20,5,Relic of Progenitus,674,1.68
+2026-07-20,6,Counterspell,672,1.67
+2026-07-20,7,Sneaky Snacker,628,1.56
+2026-07-20,8,Brainstorm,564,1.41
+2026-07-20,9,Red Elemental Blast,511,1.27
+2026-07-20,10,Blue Elemental Blast,504,1.26
+2026-07-27,1,Pyroblast,734,1.84
+2026-07-27,2,Hydroblast,711,1.78
+2026-07-27,3,Relic of Progenitus,703,1.76
+2026-07-27,4,Lórien Revealed,689,1.72
+2026-07-27,5,Counterspell,688,1.72
+2026-07-27,6,Lightning Bolt,687,1.72
+2026-07-27,7,Sneaky Snacker,595,1.49
+2026-07-27,8,Brainstorm,565,1.41
+2026-07-27,9,Blue Elemental Blast,532,1.33
+2026-07-27,10,Red Elemental Blast,521,1.30
+2026-08-03,1,Hydroblast,672,1.86
+2026-08-03,2,Pyroblast,653,1.81
+2026-08-03,3,Lórien Revealed,637,1.76
+2026-08-03,4,Counterspell,628,1.74
+2026-08-03,5,Relic of Progenitus,610,1.69
+2026-08-03,6,Lightning Bolt,586,1.62
+2026-08-03,7,Sneaky Snacker,528,1.46
+2026-08-03,8,Brainstorm,517,1.43
+2026-08-03,9,Blue Elemental Blast,478,1.32
+2026-08-03,10,Red Elemental Blast,477,1.32
+2026-08-17,1,Hydroblast,379,1.89
+2026-08-17,2,Pyroblast,367,1.83
+2026-08-17,3,Counterspell,328,1.64
+2026-08-17,4,Relic of Progenitus,320,1.60
+2026-08-17,5,Lórien Revealed,319,1.59
+2026-08-17,6,Lightning Bolt,301,1.50
+2026-08-17,7,Sneaky Snacker,284,1.42
+2026-08-17,8,Brainstorm,242,1.21
+2026-08-17,9,Breath Weapon,231,1.15
+2026-08-17,10,Red Elemental Blast,230,1.15
+2026-08-24,1,Hydroblast,330,2.07
+2026-08-24,2,Pyroblast,317,1.99
+2026-08-24,3,Relic of Progenitus,281,1.76
+2026-08-24,4,Counterspell,272,1.71
+2026-08-24,5,Lórien Revealed,232,1.46
+2026-08-24,6,Lightning Bolt,228,1.43
+2026-08-24,7,Sneaky Snacker,228,1.43
+2026-08-24,8,Writhing Chrysalis,206,1.29
+2026-08-24,9,Breath Weapon,197,1.24
+2026-08-24,10,Voldaren Epicure,196,1.23
+2026-08-31,1,Pyroblast,393,2.22
+2026-08-31,2,Relic of Progenitus,372,2.10
+2026-08-31,3,Hydroblast,366,2.06
+2026-08-31,4,Counterspell,284,1.60
+2026-08-31,5,Lightning Bolt,275,1.55
+2026-08-31,6,Sneaky Snacker,255,1.44
+2026-08-31,7,Voldaren Epicure,245,1.38
+2026-08-31,8,Highway Robbery,239,1.35
+2026-08-31,9,Lava Dart,235,1.32
+2026-08-31,10,Breath Weapon,228,1.29
+2026-09-07,1,Relic of Progenitus,603,2.03
+2026-09-07,2,Hydroblast,602,2.03
+2026-09-07,3,Pyroblast,593,2.00
+2026-09-07,4,Counterspell,456,1.54
+2026-09-07,5,Lightning Bolt,455,1.53
+2026-09-07,6,Voldaren Epicure,396,1.34
+2026-09-07,7,Sneaky Snacker,391,1.32
+2026-09-07,8,Breath Weapon,376,1.27
+2026-09-07,9,Blue Elemental Blast,372,1.25
+2026-09-07,10,Highway Robbery,359,1.21
+2026-09-14,1,Hydroblast,666,2.12
+2026-09-14,2,Relic of Progenitus,639,2.03
+2026-09-14,3,Pyroblast,622,1.98
+2026-09-14,4,Counterspell,487,1.55
+2026-09-14,5,Lightning Bolt,487,1.55
+2026-09-14,6,Voldaren Epicure,426,1.36
+2026-09-14,7,Blue Elemental Blast,404,1.29
+2026-09-14,8,Sneaky Snacker,399,1.27
+2026-09-14,9,Lórien Revealed,394,1.25
+2026-09-14,10,Highway Robbery,371,1.18
+2026-09-21,1,Hydroblast,782,2.09
+2026-09-21,2,Pyroblast,714,1.91
+2026-09-21,3,Relic of Progenitus,654,1.75
+2026-09-21,4,Lightning Bolt,585,1.57
+2026-09-21,5,Counterspell,532,1.42
+2026-09-21,6,Sneaky Snacker,483,1.29
+2026-09-21,7,Blue Elemental Blast,471,1.26
+2026-09-21,8,Lórien Revealed,465,1.24
+2026-09-21,9,Fiery Temper,442,1.18
+2026-09-21,10,Highway Robbery,440,1.18
+2026-09-28,1,Hydroblast,962,2.25
+2026-09-28,2,Pyroblast,745,1.74
+2026-09-28,3,Counterspell,688,1.61
+2026-09-28,4,Lórien Revealed,649,1.52
+2026-09-28,5,Relic of Progenitus,641,1.50
+2026-09-28,6,Lightning Bolt,617,1.44
+2026-09-28,7,Blue Elemental Blast,567,1.33
+2026-09-28,8,Sneaky Snacker,512,1.20
+2026-09-28,9,Annul,502,1.17
+2026-09-28,10,Refurbished Familiar,468,1.09
+2026-10-05,1,Hydroblast,1052,2.34
+2026-10-05,2,Lórien Revealed,815,1.82
+2026-10-05,3,Pyroblast,795,1.77
+2026-10-05,4,Counterspell,789,1.76
+2026-10-05,5,Lightning Bolt,634,1.41
+2026-10-05,6,Annul,630,1.40
+2026-10-05,7,Blue Elemental Blast,620,1.38
+2026-10-05,8,Relic of Progenitus,585,1.30
+2026-10-05,9,Sneaky Snacker,560,1.25
+2026-10-05,10,Brainstorm,543,1.21
+2026-10-12,1,Hydroblast,1223,2.30
+2026-10-12,2,Lórien Revealed,1018,1.92
+2026-10-12,3,Pyroblast,944,1.78
+2026-10-12,4,Counterspell,934,1.76
+2026-10-12,5,Annul,768,1.44
+2026-10-12,6,Blue Elemental Blast,761,1.43
+2026-10-12,7,Lightning Bolt,760,1.43
+2026-10-12,8,Baleful Strix,731,1.38
+2026-10-12,9,Relic of Progenitus,662,1.25
+2026-10-12,10,Cast Down,653,1.23
+2026-10-19,1,Hydroblast,1244,2.34
+2026-10-19,2,Lórien Revealed,1115,2.10
+2026-10-19,3,Counterspell,991,1.86
+2026-10-19,4,Pyroblast,981,1.85
+2026-10-19,5,Annul,847,1.59
+2026-10-19,6,Blue Elemental Blast,798,1.50
+2026-10-19,7,Lightning Bolt,771,1.45
+2026-10-19,8,Baleful Strix,754,1.42
+2026-10-19,9,Cast Down,700,1.32
+2026-10-19,10,Relic of Progenitus,683,1.29
+2026-10-26,1,Hydroblast,1117,2.17
+2026-10-26,2,Pyroblast,1074,2.09
+2026-10-26,3,Lórien Revealed,1032,2.00
+2026-10-26,4,Counterspell,903,1.75
+2026-10-26,5,Lightning Bolt,821,1.59
+2026-10-26,6,Annul,790,1.53
+2026-10-26,7,Blue Elemental Blast,757,1.47
+2026-10-26,8,Sneaky Snacker,712,1.38
+2026-10-26,9,Relic of Progenitus,679,1.32
+2026-10-26,10,Baleful Strix,658,1.28
+2026-11-02,1,Pyroblast,1174,2.31
+2026-11-02,2,Hydroblast,1065,2.09
+2026-11-02,3,Lórien Revealed,968,1.90
+2026-11-02,4,Counterspell,861,1.69
+2026-11-02,5,Lightning Bolt,840,1.65
+2026-11-02,6,Annul,745,1.46
+2026-11-02,7,Blue Elemental Blast,745,1.46
+2026-11-02,8,Sneaky Snacker,744,1.46
+2026-11-02,9,Relic of Progenitus,666,1.31
+2026-11-02,10,Voldaren Epicure,608,1.20
+2026-11-09,1,Pyroblast,1188,2.45
+2026-11-09,2,Hydroblast,1030,2.12
+2026-11-09,3,Lórien Revealed,928,1.91
+2026-11-09,4,Counterspell,843,1.74
+2026-11-09,5,Lightning Bolt,771,1.59
+2026-11-09,6,Sneaky Snacker,752,1.55
+2026-11-09,7,Blue Elemental Blast,702,1.45
+2026-11-09,8,Annul,701,1.44
+2026-11-09,9,Relic of Progenitus,604,1.24
+2026-11-09,10,Fiery Temper,570,1.17
+2026-11-16,1,Pyroblast,1225,2.51
+2026-11-16,2,Hydroblast,1012,2.08
+2026-11-16,3,Lórien Revealed,896,1.84
+2026-11-16,4,Counterspell,825,1.69
+2026-11-16,5,Sneaky Snacker,780,1.60
+2026-11-16,6,Lightning Bolt,750,1.54
+2026-11-16,7,Blue Elemental Blast,702,1.44
+2026-11-16,8,Annul,666,1.37
+2026-11-16,9,Relic of Progenitus,585,1.20
+2026-11-16,10,Fiery Temper,584,1.20
+2026-11-23,1,Pyroblast,937,2.40
+2026-11-23,2,Hydroblast,872,2.23
+2026-11-23,3,Lórien Revealed,771,1.97
+2026-11-23,4,Counterspell,707,1.81
+2026-11-23,5,Blue Elemental Blast,608,1.56
+2026-11-23,6,Sneaky Snacker,576,1.47
+2026-11-23,7,Annul,568,1.45
+2026-11-23,8,Lightning Bolt,550,1.41
+2026-11-23,9,Brainstorm,481,1.23
+2026-11-23,10,Relic of Progenitus,451,1.15
