@@ -249,6 +249,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .trendline .arrow{font-size:16px}
   .trendline .up{color:var(--up)}
   .trendline .dn{color:var(--down)}
+  /* Card trend popup */
+  .modal{position:fixed;inset:0;z-index:60;background:rgba(15,23,42,.45);display:flex;align-items:center;justify-content:center;padding:20px}
+  .modal-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;max-width:940px;width:100%;box-shadow:0 24px 70px rgba(15,23,42,.35)}
+  .modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+  .modal-head h3{margin:0;font-size:16px}
+  .modal-close{background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--muted);padding:0 6px;border-radius:6px}
+  .modal-close:hover{color:var(--text);background:var(--panel2)}
   /* Timeline header + source breakdown (top-right) */
   .tl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
   .tl-title{font-size:16px;font-weight:800;letter-spacing:-.01em}
@@ -312,8 +319,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div>
           <div class="lbl">Granularity</div>
           <div class="seg" id="granSeg">
-            <button data-g="quarter" class="active">Quarterly</button>
-            <button data-g="month">Monthly</button>
+            <button data-g="quarter">Quarterly</button>
+            <button data-g="month" class="active">Monthly</button>
           </div>
         </div>
         <div>
@@ -339,17 +346,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div>
           <div class="lbl">Period B</div>
           <select id="selB"></select>
-        </div>
-      </div>
-      <div class="weights-panel">
-        <div class="wtitle">Weights <a class="info" href="#about-weights" title="What do these weights do?">&#9432;</a></div>
-        <div class="wrow">
-          <div class="lbl">Paper weight <span class="weightval" id="wval">1.00&times;</span></div>
-          <input type="range" id="wslider" min="0.5" max="5" step="0.25" value="1"/>
-        </div>
-        <div class="wrow">
-          <div class="lbl">Placement weight <span class="weightval" id="pval">0%</span></div>
-          <input type="range" id="pslider" min="0" max="1" step="0.05" value="0"/>
         </div>
       </div>
     </div>
@@ -385,7 +381,6 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <h3 style="margin:0 0 4px;font-size:15px">Meta Shift: A &rarr; B (share of field)</h3>
     <div class="caveat" style="margin-bottom:12px">Each category's share of all copies, A vs B, with the change in pp. Weighted by copies, whole field (respects variant / source / weights).</div>
     <div class="stats" id="statsGrid"></div>
-    <div style="margin-top:14px" id="trendList"></div>
   </div>
 
   <div class="card" id="topCardsCard">
@@ -419,17 +414,34 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div id="aiOut" class="aiout" style="display:none"></div>
   </div>
 
-  <div class="card" id="trendCard" style="display:none">
-    <h3 id="trendTitle" style="margin:0 0 10px;font-size:15px"></h3>
-    <div class="chartbox">
-      <svg id="trend" viewBox="0 0 1080 300" preserveAspectRatio="xMidYMid meet"></svg>
+  <div class="modal" id="trendModal" style="display:none">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="trendTitle"></h3>
+        <button id="trendClose" class="modal-close" title="Close" aria-label="Close">&times;</button>
+      </div>
+      <div class="chartbox">
+        <svg id="trend" viewBox="0 0 1080 300" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+      <div class="caveat" id="trendNote"></div>
     </div>
-    <div class="caveat" id="trendNote"></div>
   </div>
 
   <div class="card">
     <h3 style="margin:0 0 6px;font-size:15px">Events <span id="evcount" style="color:var(--muted);font-weight:400;font-size:13px"></span></h3>
     <div class="evlist" id="evlist"></div>
+  </div>
+
+  <div class="weights-panel" style="max-width:520px">
+    <div class="wtitle">Weights (power-user) <a class="info" href="#about-weights" title="What do these weights do?">&#9432;</a></div>
+    <div class="wrow">
+      <div class="lbl">Paper weight <span class="weightval" id="wval">1.00&times;</span></div>
+      <input type="range" id="wslider" min="0.5" max="5" step="0.25" value="1"/>
+    </div>
+    <div class="wrow">
+      <div class="lbl">Placement weight <span class="weightval" id="pval">0%</span></div>
+      <input type="range" id="pslider" min="0" max="1" step="0.05" value="0"/>
+    </div>
   </div>
 
   <div class="card" id="about-weights">
@@ -455,7 +467,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   var EVENTS = DATA.eventList || [];
 
   var state = {
-    gran: "quarter",
+    gran: "month",
     variant: "main+side",
     source: "All",
     weight: 1,
@@ -667,30 +679,26 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         + "<div class='statbody'>" + boxBody(group, items) + "</div></div>";
     }
 
-    document.getElementById("statsGrid").innerHTML =
-      box("Primary type", "type", null, MINPP) +
-      box("Secondary type", "type2", null, MINPP) +
-      box("CMC", "cmc", CMC_ORDER, 0) +
-      box("Playstyle tags", "tag", null, MINPP);
-
-    // Top 5 trends = playstyle tags by |Δpp| (|Δ| > 0.1pp); hover ⓘ for top 3 drivers.
-    var tagTrends = rowsFor("tag", null, MINPP).slice(0, 5);
-    var html = "<div style='font-size:13px;font-weight:600;margin-bottom:8px;color:var(--muted)'>Top 5 meta trends (share of field, A &rarr; B)</div>";
-    if (tagTrends.length) {
-      tagTrends.forEach(function(t){
+    // Top 5 meta trends as the 4th column (playstyle tags by |Δpp|, |Δ| > 0.1pp).
+    function trendsBox(){
+      var tagTrends = rowsFor("tag", null, MINPP).slice(0, 5);
+      var body = tagTrends.length ? tagTrends.map(function(t){
         var up = t.d >= 0;
-        html += "<div class='trendline'>"
-          + "<span class='arrow " + (up ? "up" : "dn") + "'>" + (up ? "\u25b2" : "\u25bc") + "</span>"
-          + "<span style='font-weight:600'>" + esc(t.k) + "</span>"
-          + "<span style='color:var(--muted)'>" + t.sA.toFixed(1) + "% &rarr; " + t.sB.toFixed(1) + "% "
-          + "<b class='" + (up ? "pp-pos" : "pp-neg") + "'>" + (up ? "+" : "") + t.d.toFixed(1) + "pp</b></span>"
+        return "<div class='srow3'>"
+          + "<span class='sk'><span class='" + (up ? "pp-pos" : "pp-neg") + "'>" + (up ? "\u25b2" : "\u25bc") + "</span> " + esc(t.k) + "</span>"
+          + "<span class='sv'>" + t.sA.toFixed(1) + "% &rarr; " + t.sB.toFixed(1) + "%</span>"
+          + "<span class='sd " + (up ? "pp-pos" : "pp-neg") + "'>" + (up ? "+" : "") + t.d.toFixed(1) + "pp</span>"
           + "<span class='contrib' data-g='tag' data-k='" + esc(t.k) + "'>&#9432;</span>"
           + "</div>";
-      });
-    } else {
-      html += "<div class='caveat'>No card metadata for these periods.</div>";
+      }).join("") : "<div class='srow3'><span class='sk'>&mdash; No trends &mdash;</span></div>";
+      return "<div class='statbox' data-box='trends'><h4>Top 5 meta trends</h4><div class='statbody'>" + body + "</div></div>";
     }
-    document.getElementById("trendList").innerHTML = html;
+
+    document.getElementById("statsGrid").innerHTML =
+      box("Primary type", "type", null, MINPP) +
+      box("CMC", "cmc", CMC_ORDER, 0) +
+      box("Playstyle tags", "tag", null, MINPP) +
+      trendsBox();
     cardEl.style.display = "";
   }
 
@@ -769,9 +777,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   function renderTrend(){
     var card = state.selCard;
-    var cardEl = document.getElementById("trendCard");
+    var cardEl = document.getElementById("trendModal");
     if (!card) { cardEl.style.display = "none"; return; }
-    cardEl.style.display = "";
+    cardEl.style.display = "flex";
     document.getElementById("trendTitle").textContent =
       card + " — share of field, " + state.variant + " / " + state.source
       + (state.source === "All" && state.weight !== 1 ? " (paper weight " + state.weight + "x)" : "");
@@ -1241,7 +1249,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (b) toggleExpand(b);
     });
   });
-  ["statsGrid", "trendList"].forEach(function(id){
+  ["statsGrid"].forEach(function(id){
     var host = document.getElementById(id);
     if (!host) return;
     host.addEventListener("mouseover", function(e){
@@ -1279,6 +1287,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   document.getElementById("gaintable").addEventListener("click", tableClick);
   document.getElementById("losstable").addEventListener("click", tableClick);
+
+  function closeTrend(){
+    state.selCard = null;
+    Array.prototype.forEach.call(document.querySelectorAll("tr.cardrow"), function(t){ t.classList.remove("selcard"); });
+    renderTrend();
+  }
+  document.getElementById("trendClose").addEventListener("click", closeTrend);
+  document.getElementById("trendModal").addEventListener("click", function(e){ if (e.target === this) closeTrend(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeTrend(); });
 
   document.getElementById("subline").textContent =
     META.start + " to " + META.end + " · top 32/event · by copy · " + META.generated;
